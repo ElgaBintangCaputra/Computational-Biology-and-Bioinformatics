@@ -143,3 +143,5 @@ FJ237599.1|Epinephelus_malabaricus|Epinephelidae FJ237599.1 Epinephelus malabari
                   3. Post-Audit + Thunnus Complex Resolved (n=227)        227                 Linear SVM (6-mer)       0.8370    0.8111
                   3. Post-Audit + Thunnus Complex Resolved (n=227)        227              Random Forest (6-mer)       0.9956    0.9947
 11:41:12 [INFO] Selesai Langkah 5.
+23:02:38 [INFO] == Langkah 6: Peta Sebaran Geografis Sampel ==
+23:02:44 [INFO] Selesai Langkah 6 (224/229 sekuens terpetakan).

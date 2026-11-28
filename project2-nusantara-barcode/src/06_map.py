@@ -97,7 +97,7 @@ def main():
         projection="natural earth",
     )
     fig.update_geos(center={"lat": 0, "lon": 118}, projection_scale=2.2)
-    fig.write_html(str(paths["figures_dir"] / "06_sampling_map.html"))
+    fig.write_html(str(paths["figures_dir"] / "06_sampling_map.html"), include_plotlyjs="cdn")
 
     # Grafik batang negara asal sampel (statis untuk README)
     country_counts = meta["country"].value_counts().head(12).iloc[::-1]
