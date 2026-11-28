@@ -1,4 +1,4 @@
-# 🦏 NusantaraRhino: Integrated Demographic, Genetic, and Environmental Stochastic Modeling for the Long-Term Conservation of the Javan Rhinoceros (*Rhinoceros sondaicus*)
+# 🦏 SondaicaPVA: Pemodelan stokastik berbasis individu, dinamika genetika populasi, dan kopula bencana berkorelasi untuk evaluasi viabilitas jangka panjang badak jawa (*Rhinoceros sondaicus*)
 
 > **Kandidat Publikasi Ilmiah — Research Manuscript Title:**  
 > *Evaluating the Long-Term Viability of the Javan Rhinoceros under Alternative Conservation Strategies: An Integrated Stochastic Population and Genetic Modeling Approach*  

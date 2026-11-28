@@ -1,0 +1,8 @@
+sigma_strain,cs_sign_flip_probability,mdp_mean_mdr_log2_mic,naive_random_mean_mdr_log2_mic,naive_periodic_mean_mdr_log2_mic,static_mono_mean_mdr_log2_mic,mdr_reduction_vs_random_log2,mdr_reduction_vs_periodic_log2,cohens_d_vs_random,mwu_pvalue_mdp_less_than_random,mwu_pvalue_mdp_less_than_periodic,mwu_pvalue_mdp_less_than_mono,beats_all_naive_baselines_at_alpha_0.05,hypothesis_status
+0.0,0.0,2.7058,3.7492,3.7522,4.1434,1.0434,1.0464,3.6594,1.6111e-27,4.6929e-28,4.6929e-28,True,SUPPORTED (Significant MDR Suppression vs All Naive Baselines)
+0.25,0.0508,3.5348,4.2083,4.2876,4.024,0.6735,0.7527,1.0372,6.9964e-09,8.0172e-12,4.0596e-06,True,SUPPORTED (Significant MDR Suppression vs All Naive Baselines)
+0.5,0.2094,3.9922,4.4574,4.426,4.718,0.4652,0.4338,0.4116,0.008334,0.017399,0.00018703,True,SUPPORTED (Significant MDR Suppression vs All Naive Baselines)
+0.75,0.3289,4.5945,4.6688,4.6422,4.5088,0.0743,0.0478,0.0647,0.43965,0.5034,0.67444,False,FALSIFIED (Breakdown Regime: No Significant Advantage Over Naive Cycling)
+1.0,0.3602,4.2172,4.349,4.3146,4.5217,0.1319,0.0975,0.0888,0.36581,0.40626,0.17707,False,FALSIFIED (Breakdown Regime: No Significant Advantage Over Naive Cycling)
+1.5,0.4461,4.6222,4.7601,4.718,4.7164,0.1379,0.0958,0.0921,0.38132,0.45855,0.45448,False,FALSIFIED (Breakdown Regime: No Significant Advantage Over Naive Cycling)
+2.0,0.4727,4.343,4.3934,4.252,4.3516,0.0504,-0.0909,0.0311,0.50749,0.70099,0.55363,False,FALSIFIED (Breakdown Regime: No Significant Advantage Over Naive Cycling)

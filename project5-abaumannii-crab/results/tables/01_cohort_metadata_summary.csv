@@ -1,0 +1,8 @@
+clone_lineage,n_isolates,dominant_mlst,mean_genome_mb,mean_accessory_genes,comM_disruption_pct,dominant_abar_island,crab_resistance_pct,blaOXA23_pct,blaNDM1_pct,armA_pct,carO_disrupted_pct,adeRS_mut_pct,median_meropenem_log2_mic
+IC1,13,ST1,3.961,938.4,100.0,AbaR1,84.6,69.2,0.0,7.7,46.2,53.8,4.03
+IC2,27,ST2,3.944,929.3,100.0,AbGRI1,96.3,88.9,7.4,77.8,70.4,70.4,5.33
+Non-IC,9,ST437,3.898,866.8,11.1,Intact_comM,22.2,11.1,0.0,0.0,22.2,22.2,-0.53
+IC3,3,ST3,3.959,944.0,100.0,AbaR3,66.7,0.0,0.0,0.0,33.3,33.3,4.39
+Regional_ST25,3,ST25,3.931,924.3,100.0,AbaR4,100.0,100.0,0.0,33.3,66.7,66.7,5.37
+Regional_ST79,2,ST79,3.899,876.0,0.0,Intact_comM,100.0,0.0,0.0,0.0,50.0,50.0,4.59
+Regional_ST85,3,ST85,3.907,907.0,100.0,AbaR4,100.0,0.0,100.0,0.0,66.7,33.3,6.21

@@ -1,0 +1,25 @@
+evolution_mode,include_hgt,concentration_ug_ml,concentration_regime,fixation_probability,median_generations_to_fixation,iqr25_generations,iqr75_generations,mean_mutational_steps,sd_mutational_steps,mean_final_resistant_freq,modal_dominant_genotype
+Point_Mutation_Only,False,0.015,Sub-MIC,0.0,1200.0,1200.0,1200.0,0.0,0.0,0.0,0000
+Point_Mutation_Only,False,0.04,Sub-MIC,0.0,1200.0,1200.0,1200.0,1.821,0.35,0.0,1100
+Point_Mutation_Only,False,0.08,Sub-MIC,0.0,1200.0,1200.0,1200.0,2.0,0.0,0.0,1100
+Point_Mutation_Only,False,0.125,MSW (Mutant Selection Window),0.25,1200.0,1184.5,1200.0,2.126,0.217,0.1265,1010
+Point_Mutation_Only,False,0.25,MSW (Mutant Selection Window),0.125,1200.0,1200.0,1200.0,2.091,0.202,0.0853,1010
+Point_Mutation_Only,False,0.5,MSW (Mutant Selection Window),1.0,353.0,208.0,427.0,2.512,0.01,0.5115,1110
+Point_Mutation_Only,False,1.0,MSW (Mutant Selection Window),1.0,164.0,142.5,211.2,2.604,0.183,0.5571,1110
+Point_Mutation_Only,False,2.0,MSW (Mutant Selection Window),0.825,496.5,202.5,997.8,2.275,0.924,0.513,1110
+Point_Mutation_Only,False,3.2,MSW (Mutant Selection Window),0.225,1200.0,1200.0,1200.0,0.733,1.122,0.1332,0000
+Point_Mutation_Only,False,4.0,Supra-MPC,0.075,1200.0,1200.0,1200.0,0.241,0.745,0.0488,0000
+Point_Mutation_Only,False,8.0,Supra-MPC,0.025,1200.0,1200.0,1200.0,0.064,0.401,0.0143,0000
+Point_Mutation_Only,False,16.0,Supra-MPC,0.0,1200.0,1200.0,1200.0,0.025,0.156,0.0,0000
+Point_Mutation_Plus_HGT,True,0.015,Sub-MIC,0.0,1200.0,1200.0,1200.0,0.0,0.0,0.0,0000
+Point_Mutation_Plus_HGT,True,0.04,Sub-MIC,1.0,213.0,207.0,217.2,2.041,0.028,0.5065,1111
+Point_Mutation_Plus_HGT,True,0.08,Sub-MIC,1.0,45.0,44.0,46.0,2.161,0.078,0.5397,1111
+Point_Mutation_Plus_HGT,True,0.125,MSW (Mutant Selection Window),1.0,23.0,23.0,24.0,2.305,0.139,0.5758,1111
+Point_Mutation_Plus_HGT,True,0.25,MSW (Mutant Selection Window),1.0,11.0,11.0,11.0,2.68,0.308,0.667,1111
+Point_Mutation_Plus_HGT,True,0.5,MSW (Mutant Selection Window),1.0,7.0,7.0,8.0,3.124,0.353,0.7765,1111
+Point_Mutation_Plus_HGT,True,1.0,MSW (Mutant Selection Window),1.0,9.0,6.0,14.0,3.685,0.206,0.9163,1111
+Point_Mutation_Plus_HGT,True,2.0,MSW (Mutant Selection Window),1.0,42.5,18.5,75.2,3.851,0.343,0.9572,1111
+Point_Mutation_Plus_HGT,True,3.2,MSW (Mutant Selection Window),1.0,117.5,60.8,231.5,3.632,0.272,0.9003,1111
+Point_Mutation_Plus_HGT,True,4.0,Supra-MPC,1.0,327.0,136.0,670.2,3.815,0.301,0.9434,1111
+Point_Mutation_Plus_HGT,True,8.0,Supra-MPC,0.25,1200.0,1177.5,1200.0,0.712,1.233,0.178,0000
+Point_Mutation_Plus_HGT,True,16.0,Supra-MPC,0.175,1200.0,1200.0,1200.0,0.636,1.382,0.1589,0000

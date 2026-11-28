@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "source": "NCBI Entrez BioProject & MIBiG 3.1 Deterministic Local Cache",
+    "n_extreme_bgcs": 120,
+    "n_indonesian_bgcs": 65,
+    "n_global_control_bgcs": 55,
+    "n_mibig_reference": 40
+  },
+  "bioprojects": [
+    "PRJNA648219",
+    "PRJNA591402",
+    "PRJNA719310",
+    "PRJEB41892",
+    "PRJNA804512",
+    "PRJNA431928",
+    "PRJNA389104",
+    "PRJNA552811",
+    "PRJNA498732"
+  ]
+}

@@ -1,4 +1,4 @@
-# 🫁 TB-Signature: Host Blood Transcriptomic Biomarker Discovery, Cross-Platform Machine Learning, & Systems Biology Modeling for Tuberculosis
+# 🫁 HemoSig-TB: Pemodelan transkriptomik darah inang lintas-kohort menggunakan *nested cross-validation* dan sistem dinamik Boolean–ODE untuk identifikasi biomarker *Mycobacterium tuberculosis*
 
 > **Bidang Riset:** Translational & Clinical Bioinformatics • Microarray Transcriptomics • Explainable Machine Learning • Systems Biology (Boolean Network & Continuous ODE)  
 > **Kohort Data:** `GSE19444`, `GSE19439`, `GSE19442` (*Discovery*, $n=147$, Illumina HumanHT-12 V3 `GPL6947`) → `GSE37250` (*Independent External Validation*, $n=537$, Illumina HumanHT-12 V4 `GPL10558`)

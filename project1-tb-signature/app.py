@@ -26,12 +26,12 @@ TABLE_DIR = PROJECT_DIR / "results" / "tables"
 MODEL_PATH = PROJECT_DIR / "results" / "models" / "tb_signature_model.joblib"
 
 st.set_page_config(
-    page_title="TB-Signature | Biomarker TBC & Machine Learning",
+    page_title="HemoSig-TB | Transkriptomik & Sistem Dinamik TBC",
     page_icon="🫁",
     layout="wide",
 )
 
-st.title("🫁 TB-Signature: Penemuan Biomarker Darah TBC Berbasis Transcriptomics & ML")
+st.title("🫁 HemoSig-TB: Pemodelan transkriptomik darah inang lintas-kohort menggunakan nested cross-validation dan sistem dinamik Boolean–ODE untuk identifikasi biomarker Mycobacterium tuberculosis")
 st.caption(
     "Portofolio Bioinformatika & Biologi Komputasi • Discovery: GSE19444, GSE19439, GSE19442 (GPL6947) "
     "• Validasi Eksternal: GSE37250 (GPL10558)"

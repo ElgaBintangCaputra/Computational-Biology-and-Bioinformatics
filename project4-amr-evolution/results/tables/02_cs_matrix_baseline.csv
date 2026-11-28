@@ -1,0 +1,7 @@
+selected_drug_code,selected_drug_name,antibiotic_class,delta_log2_mic_CIP,delta_log2_mic_GEN,delta_log2_mic_CAZ,delta_log2_mic_MEM,delta_log2_mic_TET,delta_log2_mic_COL
+CIP,Ciprofloxacin,Fluoroquinolone,1.65,-0.85,0.45,0.35,0.6,-0.55
+GEN,Gentamicin,Aminoglycoside,-0.9,1.75,-0.35,-0.45,-0.75,0.5
+CAZ,Ceftazidime,Cephalosporin (3GC),0.35,-0.5,1.7,0.8,0.25,-0.4
+MEM,Meropenem,Carbapenem,0.4,-0.6,0.75,1.6,0.3,-0.45
+TET,Tetracycline,Tetracycline,0.55,-0.8,0.2,0.25,1.55,-0.35
+COL,Colistin,Polymyxin,-0.5,0.65,-0.4,-0.35,-0.45,1.8

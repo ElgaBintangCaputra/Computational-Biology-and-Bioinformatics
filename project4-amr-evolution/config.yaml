@@ -1,0 +1,156 @@
+# ==============================================================================
+# Project 4 (AMR Quartet — Project 1): Evolutionary Dynamics of Antimicrobial
+# Resistance, Collateral Sensitivity Steering Breakdown, & Global Crisis LHS
+# ==============================================================================
+
+project:
+  name: "AMR-Evolution-MSW-CS-Crisis"
+  version: "1.0.0"
+  random_seed: 42
+  author: "Computational Biology & Bioinformatics Portfolio"
+
+# ------------------------------------------------------------------------------
+# Module 01: Epistatic Fitness Landscape & Mutant Selection Window (MSW)
+# Calibrated to canonical 4-locus beta-lactamase (TEM-1 -> TEM-52) /
+# fluoroquinolone (gyrA/parC/marR) stepwise resistance evolution.
+# ------------------------------------------------------------------------------
+msw_landscape:
+  n_loci: 4
+  loci_labels:
+    - "L1:M182T (Global Stabilizer)"
+    - "L2:E104K (Active-Site Loop)"
+    - "L3:G238S (Oxyimino-Substrate Expansion)"
+    - "L4:Promoter_dup (High-Level Expression)"
+  # Base drug-free growth rate (relative fitness of wild-type 0000 = 1.0)
+  wt_mic_ug_ml: 0.125
+  mpc_ug_ml: 4.000
+  hill_kappa: 1.85
+  max_growth_rate: 1.00
+  max_kill_rate: -0.65
+  # Population genetics parameters (Wright-Fisher / Moran hybrid)
+  effective_pop_size_ne: 10000000    # N_e = 10^7 cells
+  point_mutation_rate_mu: 1.0e-8     # per locus per generation
+  hgt_plasmid_influx_rate: 5.0e-7    # horizontal gene transfer influx rate
+  max_generations: 1200
+  n_replicates_per_conc: 40
+  concentration_grid_ug_ml:
+    - 0.015
+    - 0.040
+    - 0.080
+    - 0.125
+    - 0.250
+    - 0.500
+    - 1.000
+    - 2.000
+    - 3.200
+    - 4.000
+    - 8.000
+    - 16.000
+
+# ------------------------------------------------------------------------------
+# Module 02: Collateral Sensitivity (CS) MDP Steering vs. Naive Baselines
+# & Falsifiable Hypothesis Test across Strain Heterogeneity (sigma_strain)
+# ------------------------------------------------------------------------------
+collateral_sensitivity:
+  antibiotics:
+    - code: "CIP"
+      name: "Ciprofloxacin"
+      class: "Fluoroquinolone"
+    - code: "GEN"
+      name: "Gentamicin"
+      class: "Aminoglycoside"
+    - code: "CAZ"
+      name: "Ceftazidime"
+      class: "Cephalosporin (3GC)"
+    - code: "MEM"
+      name: "Meropenem"
+      class: "Carbapenem"
+    - code: "TET"
+      name: "Tetracycline"
+      class: "Tetracycline"
+    - code: "COL"
+      name: "Colistin"
+      class: "Polymyxin"
+  # Reference collateral sensitivity matrix (Delta log2 MIC of column drug
+  # when bacterial population adapts for 1 clinical cycle to row drug).
+  # Calibrated to Imamovic & Sommer (2013) Cell / Lazar et al. (2014) Nat Microbiol.
+  reference_cs_matrix:
+    #        CIP    GEN    CAZ    MEM    TET    COL
+    CIP: [  1.65, -0.85,  0.45,  0.35,  0.60, -0.55 ]
+    GEN: [ -0.90,  1.75, -0.35, -0.45, -0.75,  0.50 ]
+    CAZ: [  0.35, -0.50,  1.70,  0.80,  0.25, -0.40 ]
+    MEM: [  0.40, -0.60,  0.75,  1.60,  0.30, -0.45 ]
+    TET: [  0.55, -0.80,  0.20,  0.25,  1.55, -0.35 ]
+    COL: [ -0.50,  0.65, -0.40, -0.35, -0.45,  1.80 ]
+  treatment_horizon_cycles: 36
+  n_clinical_strains_per_sigma: 80
+  mdp_discount_gamma: 0.88
+  within_host_noise_sd: 0.18
+  sigma_strain_grid:
+    - 0.00
+    - 0.25
+    - 0.50
+    - 0.75
+    - 1.00
+    - 1.50
+    - 2.00
+  significance_alpha: 0.05
+
+# ------------------------------------------------------------------------------
+# Module 03: Global AMR Crisis Coupled ODE & Latin Hypercube Sampling (LHS)
+# ------------------------------------------------------------------------------
+global_crisis_lhs:
+  historical_start_year: 1980
+  historical_end_year: 2025
+  holdout_split_year: 2010
+  forecast_end_year: 2060
+  n_lhs_samples: 2000
+  critical_coverage_threshold: 0.35
+  hypothesis_min_shift_years: 15.0
+  # Baseline Coupled ODE parameters (calibrated to 1980-2025 WHO/GRAM data)
+  ode_defaults:
+    alpha_disc: 0.24         # New effective drug arsenal influx per year
+    delta_erosion: 0.056     # Arsenal erosion rate per unit resistance burden
+    mu_obsolescence: 0.015   # Intrinsic clinical attrition / toxicity withdrawal
+    beta_sel: 0.068          # Global exponential resistance selection rate
+    gamma_contain: 0.013     # Arsenal containment suppression on R(t)
+    r_carrying_cap: 1.00     # Normalized maximum global multi-drug resistance index
+    eta_coupling: 20.5       # Clinical coverage coupling scale C(t) = A / (A + eta*R)
+  # LHS parameter uncertainty ranges (min, max) for Monte Carlo sampling
+  lhs_parameter_ranges:
+    alpha_disc: [0.18, 0.31]
+    delta_erosion: [0.045, 0.068]
+    mu_obsolescence: [0.011, 0.020]
+    beta_sel: [0.055, 0.082]
+    gamma_contain: [0.009, 0.018]
+    r_carrying_cap: [0.90, 1.12]
+    eta_coupling: [18.5, 22.5]
+    initial_r_2025_noise: [0.93, 1.07]
+  scenarios:
+    Baseline_BAU:
+      label: "1. Baseline Business-as-Usual (BAU)"
+      rd_multiplier: 1.00
+      selection_multiplier: 1.00
+      erosion_multiplier: 1.00
+    RD_Doubling_Only:
+      label: "2. R&D Pull-Incentive Doubling Only (2x Discovery, No Stewardship)"
+      rd_multiplier: 2.00
+      selection_multiplier: 1.00
+      erosion_multiplier: 1.00
+    Stewardship_Only:
+      label: "3. Global Antibiotic Stewardship Only (-38% Selection, 1x R&D)"
+      rd_multiplier: 1.00
+      selection_multiplier: 0.62
+      erosion_multiplier: 0.70
+    Combined_Stewardship_RD:
+      label: "4. Combined Stewardship + 2x R&D Pull-Incentive"
+      rd_multiplier: 2.00
+      selection_multiplier: 0.62
+      erosion_multiplier: 0.70
+
+# ------------------------------------------------------------------------------
+# Module 04: Partial Rank Correlation Coefficient (PRCC) Sensitivity
+# ------------------------------------------------------------------------------
+prcc_sensitivity:
+  n_bootstrap: 1000
+  confidence_level: 0.95

@@ -1,0 +1,32 @@
+island_track,track_order,gene_symbol,functional_class,start_norm,end_norm,strand,actual_length_kb
+"1. Intact comM (CSAB Reference ATCC 17978, 1.5 kb)",1,comM (Intact ATPase),Chromosomal_Hotspot,3.5,6.5,+,1.5
+"2. AbaR1 in comM (IC1 Reference AYE, 86.2 kb)",2,comM_5',Chromosomal_Hotspot,0.2,1.0,+,0.8
+"2. AbaR1 in comM (IC1 Reference AYE, 86.2 kb)",2,tniCABDE (Tn6019),Transposon_Backbone,1.05,2.4,+,12.5
+"2. AbaR1 in comM (IC1 Reference AYE, 86.2 kb)",2,arsCRC + merA,Heavy_Metal_Resistance,2.45,3.7,+,14.0
+"2. AbaR1 in comM (IC1 Reference AYE, 86.2 kb)",2,intI1-aacC1-aadA1-sul1,Aminoglycoside_Sulfonamide,3.75,5.8,+,24.0
+"2. AbaR1 in comM (IC1 Reference AYE, 86.2 kb)",2,tetA(B)-tetR(B),Tetracycline_Efflux,5.85,7.1,-,11.2
+"2. AbaR1 in comM (IC1 Reference AYE, 86.2 kb)",2,strA-strB,Aminoglycoside_Sulfonamide,7.15,8.2,+,9.5
+"2. AbaR1 in comM (IC1 Reference AYE, 86.2 kb)",2,uspA-sup (Tn6019_R),Transposon_Backbone,8.25,9.1,+,13.5
+"2. AbaR1 in comM (IC1 Reference AYE, 86.2 kb)",2,comM_3',Chromosomal_Hotspot,9.15,9.8,+,0.7
+"3. AbaR4 in comM (IC1/IC2 Epidemic Island, 16.8 kb)",3,comM_5',Chromosomal_Hotspot,0.2,1.0,+,0.8
+"3. AbaR4 in comM (IC1/IC2 Epidemic Island, 16.8 kb)",3,tniC-tniA-tniB-tniD-tniE (Tn6022),Transposon_Backbone,1.05,3.8,+,7.6
+"3. AbaR4 in comM (IC1/IC2 Epidemic Island, 16.8 kb)",3,ISAba1_L,IS_Promoter_Element,3.85,4.75,-,1.2
+"3. AbaR4 in comM (IC1/IC2 Epidemic Island, 16.8 kb)",3,blaOXA-23 (Tn2006),Carbapenemase,4.8,6.2,-,1.6
+"3. AbaR4 in comM (IC1/IC2 Epidemic Island, 16.8 kb)",3,ISAba1_R,IS_Promoter_Element,6.25,7.15,+,1.2
+"3. AbaR4 in comM (IC1/IC2 Epidemic Island, 16.8 kb)",3,uspA-sup (Tn6022_R),Transposon_Backbone,7.2,9.1,+,3.7
+"3. AbaR4 in comM (IC1/IC2 Epidemic Island, 16.8 kb)",3,comM_3',Chromosomal_Hotspot,9.15,9.8,+,0.7
+"4. AbGRI1 in comM (IC2 Global/Asian Clone, 21.4 kb)",4,comM_5',Chromosomal_Hotspot,0.2,0.95,+,0.8
+"4. AbGRI1 in comM (IC2 Global/Asian Clone, 21.4 kb)",4,Tn6022delta-tniAB,Transposon_Backbone,1.0,2.4,+,4.5
+"4. AbGRI1 in comM (IC2 Global/Asian Clone, 21.4 kb)",4,strA-strB,Aminoglycoside_Sulfonamide,2.45,3.6,+,2.4
+"4. AbGRI1 in comM (IC2 Global/Asian Clone, 21.4 kb)",4,tetA(B)-tetR(B),Tetracycline_Efflux,3.65,4.85,-,2.8
+"4. AbGRI1 in comM (IC2 Global/Asian Clone, 21.4 kb)",4,CR2-sul2,Aminoglycoside_Sulfonamide,4.9,5.85,+,2.1
+"4. AbGRI1 in comM (IC2 Global/Asian Clone, 21.4 kb)",4,ISAba1,IS_Promoter_Element,5.9,6.7,+,1.2
+"4. AbGRI1 in comM (IC2 Global/Asian Clone, 21.4 kb)",4,blaOXA-23 (Tn2006/Tn2009),Carbapenemase,6.75,8.15,+,2.4
+"4. AbGRI1 in comM (IC2 Global/Asian Clone, 21.4 kb)",4,ISAba1,IS_Promoter_Element,8.2,9.05,+,1.2
+"4. AbGRI1 in comM (IC2 Global/Asian Clone, 21.4 kb)",4,comM_3',Chromosomal_Hotspot,9.1,9.8,+,0.7
+"5. AbGRI2 Secondary Island (IC2 armA + Class 1 Integron, 19.2 kb)",5,IS26_L,IS_Promoter_Element,0.4,1.25,+,0.8
+"5. AbGRI2 Secondary Island (IC2 armA + Class 1 Integron, 19.2 kb)",5,armA (16S rRNA MTase),Pan_Aminoglycoside_armA,1.3,3.1,+,3.2
+"5. AbGRI2 Secondary Island (IC2 armA + Class 1 Integron, 19.2 kb)",5,msrE-mphE,Macrolide_Resistance,3.15,4.5,+,2.9
+"5. AbGRI2 Secondary Island (IC2 armA + Class 1 Integron, 19.2 kb)",5,intI1-aacC1-aadA1,Aminoglycoside_Sulfonamide,4.55,6.8,+,6.4
+"5. AbGRI2 Secondary Island (IC2 armA + Class 1 Integron, 19.2 kb)",5,qacEdelta1-sul1,Aminoglycoside_Sulfonamide,6.85,8.4,+,3.8
+"5. AbGRI2 Secondary Island (IC2 armA + Class 1 Integron, 19.2 kb)",5,IS26_R,IS_Promoter_Element,8.45,9.35,+,0.8

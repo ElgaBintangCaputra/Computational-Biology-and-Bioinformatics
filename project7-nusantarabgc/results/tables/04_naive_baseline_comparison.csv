@@ -1,0 +1,4 @@
+selection_strategy,top_k,mean_novelty_distance,orphan_gcf_yield_pct,rediscovery_penalty_rate_pct,mean_pairwise_internal_diversity,mean_tailoring_domains,high_confidence_ad_pct,mean_prioritization_score,p_value_vs_proposed,benchmark_note
+NusantaraBGC Novelty-Filtered & AD-Constrained Pipeline (Proposed),15,0.641,100.0,0.0,0.8179,4.667,100.0,0.8664,1.0,Target within-AD novel scaffolds with zero rediscovery trap hits
+Simple Naive Baseline A (Unfiltered Contig-Size & Homology Heuristic),15,0.0634,0.0,100.0,0.7931,2.067,0.0,0.4689,1.2391942637599757e-06,Suffers severe rediscovery penalty by prioritizing large known MIBiG clusters
+"Simple Naive Baseline B (Monte Carlo Random Selection, 1000 Perms)",15,0.5351,83.6,21.54,0.8479,2.422,44.53,0.6707,0.000999000999000999,"95% CI Score: [0.592, 0.738]"

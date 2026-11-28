@@ -1,0 +1,47 @@
+year,new_antibacterial_approvals_annual,cumulative_approvals_since_1980,novel_class_milestone,effective_antibiotic_arsenal_A,global_mdr_prevalence_index_R,effective_therapeutic_coverage_C,dataset_split
+1980,3,3,Fluoroquinolones (Norfloxacin/Ciprofloxacin),14.8,0.082,0.898,Train_1980_2009
+1981,4,7,Incremental_Derivative_or_None,15.0923,0.0849,0.8966,Train_1980_2009
+1982,3,10,Incremental_Derivative_or_None,15.3682,0.0867,0.8964,Train_1980_2009
+1983,4,14,Incremental_Derivative_or_None,15.6441,0.0879,0.8968,Train_1980_2009
+1984,3,17,Incremental_Derivative_or_None,15.9005,0.0882,0.8979,Train_1980_2009
+1985,4,21,Carbapenems (Imipenem/Cilastatin),16.1821,0.093,0.8946,Train_1980_2009
+1986,3,24,Incremental_Derivative_or_None,16.335,0.0974,0.8911,Train_1980_2009
+1987,4,28,Lipoglycopeptides / Monobactams,16.5843,0.1026,0.8874,Train_1980_2009
+1988,3,31,Incremental_Derivative_or_None,16.7988,0.107,0.8845,Train_1980_2009
+1989,3,34,Incremental_Derivative_or_None,17.0427,0.1146,0.8788,Train_1980_2009
+1990,3,37,Incremental_Derivative_or_None,17.2594,0.1189,0.8763,Train_1980_2009
+1991,3,40,Incremental_Derivative_or_None,17.3894,0.1261,0.8705,Train_1980_2009
+1992,4,44,Incremental_Derivative_or_None,17.5681,0.1338,0.865,Train_1980_2009
+1993,2,46,Incremental_Derivative_or_None,17.6793,0.1396,0.8607,Train_1980_2009
+1994,1,47,Incremental_Derivative_or_None,17.7477,0.1462,0.8555,Train_1980_2009
+1995,2,49,Incremental_Derivative_or_None,17.7156,0.1532,0.8494,Train_1980_2009
+1996,3,52,Incremental_Derivative_or_None,17.6721,0.1599,0.8435,Train_1980_2009
+1997,2,54,Incremental_Derivative_or_None,17.5699,0.1677,0.8364,Train_1980_2009
+1998,2,56,Incremental_Derivative_or_None,17.4869,0.1751,0.8297,Train_1980_2009
+1999,2,58,Incremental_Derivative_or_None,17.4054,0.1855,0.8207,Train_1980_2009
+2000,2,60,Oxazolidinones (Linezolid),17.3301,0.1946,0.8129,Train_1980_2009
+2001,1,61,Incremental_Derivative_or_None,17.1992,0.204,0.8044,Train_1980_2009
+2002,1,62,Incremental_Derivative_or_None,16.9493,0.2137,0.7946,Train_1980_2009
+2003,2,64,Cyclic Lipopeptides (Daptomycin),16.7533,0.227,0.7826,Train_1980_2009
+2004,1,65,Incremental_Derivative_or_None,16.4943,0.2384,0.7714,Train_1980_2009
+2005,2,67,Glycylcyclines (Tigecycline),16.2682,0.2491,0.7611,Train_1980_2009
+2006,1,68,Incremental_Derivative_or_None,16.054,0.2632,0.7485,Train_1980_2009
+2007,1,69,Incremental_Derivative_or_None,15.7957,0.2698,0.7407,Train_1980_2009
+2008,1,70,Incremental_Derivative_or_None,15.4926,0.2818,0.7284,Train_1980_2009
+2009,1,71,Incremental_Derivative_or_None,15.2025,0.2906,0.7184,Train_1980_2009
+2010,1,72,Incremental_Derivative_or_None,14.8574,0.3061,0.703,Holdout_Test_2010_2025
+2011,1,73,Incremental_Derivative_or_None,14.5625,0.322,0.6881,Holdout_Test_2010_2025
+2012,1,74,Diarylquinolines (Bedaquiline),14.2143,0.3359,0.6737,Holdout_Test_2010_2025
+2013,0,74,Incremental_Derivative_or_None,13.841,0.3523,0.6571,Holdout_Test_2010_2025
+2014,2,76,Incremental_Derivative_or_None,13.5057,0.3641,0.644,Holdout_Test_2010_2025
+2015,1,77,Non-beta-lactam DBO Inhibitor (Avibactam),13.1529,0.381,0.6274,Holdout_Test_2010_2025
+2016,0,77,Incremental_Derivative_or_None,12.8149,0.398,0.611,Holdout_Test_2010_2025
+2017,2,79,Incremental_Derivative_or_None,12.483,0.415,0.5947,Holdout_Test_2010_2025
+2018,1,80,Incremental_Derivative_or_None,12.2524,0.4332,0.5798,Holdout_Test_2010_2025
+2019,2,82,Siderophore Cephalosporin / Pleuromutilin (Cefiderocol/Lefamulin),11.9657,0.451,0.5641,Holdout_Test_2010_2025
+2020,1,83,Incremental_Derivative_or_None,11.6916,0.4661,0.5503,Holdout_Test_2010_2025
+2021,0,83,Incremental_Derivative_or_None,11.4064,0.4848,0.5344,Holdout_Test_2010_2025
+2022,1,84,Incremental_Derivative_or_None,11.0826,0.4987,0.5201,Holdout_Test_2010_2025
+2023,1,85,Incremental_Derivative_or_None,10.7202,0.5153,0.5037,Holdout_Test_2010_2025
+2024,1,86,Novel BamA/LptD & Oral Sulopenem Approvals,10.2803,0.5338,0.4844,Holdout_Test_2010_2025
+2025,1,87,Incremental_Derivative_or_None,9.9752,0.5521,0.4685,Holdout_Test_2010_2025

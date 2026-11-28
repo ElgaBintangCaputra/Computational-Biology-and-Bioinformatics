@@ -1,0 +1,71 @@
+# =====================================================================
+# Snakefile — Automated Bio-HPC Workflow (Project 4: AMR Evolution)
+# Note: On Windows local environment, run `python run_all.py`.
+# On Linux / Slurm Bio-HPC clusters, run `snakemake --cores 4`.
+# =====================================================================
+
+configfile: "config.yaml"
+
+rule all:
+    input:
+        "results/tables/01_fitness_landscape_genotypes.csv",
+        "results/tables/01_msw_fixation_trajectories.csv",
+        "results/figures/01_msw_mutational_trajectories.png",
+        "results/tables/02_cs_matrix_baseline.csv",
+        "results/tables/02_steering_vs_naive_baselines.csv",
+        "results/tables/02_hypothesis_falsification_test.csv",
+        "results/figures/02_steering_breakdown_sigma.png",
+        "data/processed/historical_amr_pipeline_1980_2025.csv",
+        "results/tables/03_monte_carlo_fan_chart.csv",
+        "results/tables/03_crisis_window_credible_intervals.csv",
+        "results/tables/03_ode_vs_naive_loglinear_benchmark.csv",
+        "results/figures/03_global_crisis_fanchart_lhs.png",
+        "results/tables/04_prcc_sensitivity.csv",
+        "results/tables/04_executive_summary_hypotheses.csv",
+        "results/figures/04_prcc_tornado_plot.png"
+
+rule epistatic_landscape_msw:
+    input:
+        "config.yaml"
+    output:
+        genotypes="results/tables/01_fitness_landscape_genotypes.csv",
+        trajectories="results/tables/01_msw_fixation_trajectories.csv",
+        fig="results/figures/01_msw_mutational_trajectories.png"
+    shell:
+        "python src/01_epistatic_landscape_msw.py"
+
+rule collateral_sensitivity_steering:
+    input:
+        "config.yaml"
+    output:
+        cs_mat="results/tables/02_cs_matrix_baseline.csv",
+        bench="results/tables/02_steering_vs_naive_baselines.csv",
+        hyp="results/tables/02_hypothesis_falsification_test.csv",
+        fig="results/figures/02_steering_breakdown_sigma.png"
+    shell:
+        "python src/02_collateral_sensitivity_steering.py"
+
+rule global_crisis_monte_carlo:
+    input:
+        "config.yaml"
+    output:
+        hist="data/processed/historical_amr_pipeline_1980_2025.csv",
+        fan="results/tables/03_monte_carlo_fan_chart.csv",
+        ci="results/tables/03_crisis_window_credible_intervals.csv",
+        bench="results/tables/03_ode_vs_naive_loglinear_benchmark.csv",
+        fig="results/figures/03_global_crisis_fanchart_lhs.png"
+    shell:
+        "python src/03_global_crisis_monte_carlo.py"
+
+rule prcc_sensitivity_summary:
+    input:
+        "results/tables/01_msw_fixation_trajectories.csv",
+        "results/tables/02_hypothesis_falsification_test.csv",
+        "results/tables/03_crisis_window_credible_intervals.csv",
+        "results/tables/03_ode_vs_naive_loglinear_benchmark.csv"
+    output:
+        prcc="results/tables/04_prcc_sensitivity.csv",
+        exec_sum="results/tables/04_executive_summary_hypotheses.csv",
+        fig="results/figures/04_prcc_tornado_plot.png"
+    shell:
+        "python src/04_prcc_sensitivity_summary.py"

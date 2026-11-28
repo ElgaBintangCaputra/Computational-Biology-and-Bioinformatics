@@ -23,12 +23,12 @@ FIG_DIR = PROJECT_DIR / "results" / "figures"
 TABLE_DIR = PROJECT_DIR / "results" / "tables"
 
 st.set_page_config(
-    page_title="JamuNet | Network Pharmacology Jamu & Diabetes Tipe 2",
+    page_title="JamuNet | Farmakologi Jaringan & Scaffold-Split QSAR",
     page_icon="🌿",
     layout="wide",
 )
 
-st.title("🌿 JamuNet: Network Pharmacology Tanaman Jamu untuk Diabetes Tipe 2")
+st.title("🌿 JamuNet: Pemodelan farmakologi jaringan, penapisan drug-likeness, dan scaffold-split QSAR senyawa fitokimia tanaman jamu Indonesia terhadap target diabetes melitus tipe 2")
 st.caption(
     "Biologi Komputasi & In Silico Drug Discovery (PubChem + RDKit + ChEMBL + Open Targets + STRING + g:Profiler) "
     "• Untuk riset & edukasi (bukan saran medis)."

@@ -1,0 +1,17 @@
+genotype_id,genotype_bitstring,hamming_steps,drug_free_fitness_w0,fitness_cost_s0,mic_ug_ml,log2_mic_fold_vs_wt,additive_expected_log2_mic,epistatic_deviation_log2,biochemical_annotation,fitness_sub_mic_0.04,fitness_mid_msw_1.00,fitness_supra_mpc_8.00
+0,0000,0,1.0,0.0,0.125,0.0,0.0,0.0,Wild-Type (TEM-1 susceptible ancestor),0.8917,0.0209,0.0005
+1,0001,1,0.945,0.055,0.25,1.0,1.0,0.0,Promoter duplication alone (metabolic burden),0.9142,0.0675,0.0015
+2,0010,1,0.875,0.125,0.9,2.848,2.848,0.0,G238S oxyimino expansion alone (strong stability penalty),0.8723,0.395,0.0151
+3,0011,2,0.835,0.165,1.9,3.926,3.848,0.078,G238S + Promoter_dup (severe aggregation without M182T),0.8343,0.6398,0.0546
+4,0100,1,0.96,0.04,0.35,1.4854,1.4854,0.0,E104K active-site mutant (early MSW stepping stone),0.9429,0.1204,0.0029
+5,0101,2,0.925,0.075,0.85,2.7655,2.4854,0.2801,E104K + Promoter_dup,0.9218,0.3935,0.0144
+6,0110,2,0.86,0.14,2.8,4.4854,4.3334,0.152,E104K + G238S unstabilized double active-site mutant,0.8597,0.7486,0.1079
+7,0111,3,0.82,0.18,6.0,5.585,5.3334,0.2515,E104K + G238S + Promoter_dup (unstabilized hyper-producer),0.8199,0.7912,0.3034
+8,1000,1,0.985,0.015,0.18,0.5261,0.5261,0.0,M182T global stabilizer alone (neutral/slightly costly),0.9276,0.0396,0.0009
+9,1001,2,0.95,0.05,0.42,1.7485,1.5261,0.2224,M182T + Promoter_dup,0.9379,0.1589,0.0041
+10,1010,2,0.958,0.042,2.2,4.1375,3.3741,0.7634,M182T + G238S (sign epistasis: M182T rescues G238S folding!),0.9574,0.7772,0.0805
+11,1011,3,0.935,0.065,5.2,5.3785,4.3741,1.0044,M182T + G238S + Promoter_dup,0.9349,0.8927,0.2905
+12,1100,2,0.972,0.028,0.65,2.3785,2.0115,0.367,M182T + E104K stabilized single-loop variant,0.9664,0.302,0.0093
+13,1101,3,0.94,0.06,1.6,3.6781,3.0115,0.6666,M182T + E104K + Promoter_dup,0.939,0.6624,0.0455
+14,1110,3,0.952,0.048,7.5,5.9069,4.8595,1.0474,M182T + E104K + G238S (canonical TEM-52 core triad),0.9519,0.9296,0.4476
+15,1111,4,0.942,0.058,18.5,7.2095,5.8595,1.35,M182T + E104K + G238S + Promoter_dup (High-level ESBL resistant),0.942,0.9378,0.7772

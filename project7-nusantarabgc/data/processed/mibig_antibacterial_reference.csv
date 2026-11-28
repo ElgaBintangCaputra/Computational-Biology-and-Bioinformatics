@@ -1,0 +1,41 @@
+mibig_id,compound_name,bgc_class,producer_taxon,target_spectrum,canonical_smiles
+BGC0000055,Erythromycin A,PKS-I,Saccharopolyspora erythraea,Gram-positive / Macrolide,CCC1OC(=O)C(C)C(OC2CC(C)(OC)C(O)C(C)O2)C(C)C(OC2OC(C)CC(N(C)C)C2O)C(C)(O)CC(C)C(=O)C(C)C(O)C1(C)O
+BGC0000455,Vancomycin aglycone core,NRPS,Amycolatopsis orientalis,Gram-positive / Glycopeptide,CC(C)CC(C(=O)NC1C(=O)NC(CC(N)=O)C(=O)NC2C(=O)NC3C(=O)NC(c4ccc(O)c(c4)-c4c(O)cc(O)cc43)C(O)c3ccc(c(Cl)c3)OC1c1ccc(c(Cl)c1)Oc1cc2ccc1O)N(C)C
+BGC0000336,Daptomycin lipopeptide core,NRPS,Streptomyces roseosporus,Gram-positive / Lipopeptide,CCCCCCCCCC(=O)NC(Cc1c[nH]c2ccccc12)C(=O)NC(CC(N)=O)C(=O)NC(CC(=O)O)C(=O)NC1C(=O)NCC(=O)NC(CC(=O)O)C(=O)NC(C)C(=O)NC(CCC(=O)O)C(=O)NC(CC(=O)c2ccccc2N)C(=O)OC1C
+BGC0000254,Oxytetracycline,PKS-II,Streptomyces rimosus,Broad-spectrum / Tetracycline,CN(C)C1C(O)=C(C(N)=O)C(=O)C2(O)C(O)=C3C(=O)c4c(O)cccc4C(C)(O)C3C(O)C12
+BGC0000194,Actinorhodin monomer,PKS-II,Streptomyces coelicolor,Gram-positive / Benzoisochromanequinone,CC1OC2CC(O)(CC(=O)O)CC2=C2C(=O)c3c(O)ccc(O)c3C(=O)C21
+BGC0000136,Rifamycin SV core,Hybrid_NRPS_PKS,Amycolatopsis mediterranei,Mycobacteria / Ansamycin,CC1=CC=CC(C)C(C)C(O)C(C)C(O)C(C)C(O)C(C)=CC(=O)C2(C)Oc3c(C)c(O)c4c(O)c(c(O)cc4c32)NC1=O
+BGC0000535,Nisin Ring A-B lanthipeptide motif,RiPP_Lantipeptide,Lactococcus lactis,Gram-positive / Lipid II binder,C=C(N)C1NC(=O)C2CSCC(NC(=O)C(CC(C)C)NC(=O)C(C(C)CC)NC1=O)C(=O)NC(Cc1c[nH]cn1)C(=O)NC(C)CS2
+BGC0000558,Subtilin thioether macrocycle,RiPP_Lantipeptide,Bacillus subtilis,Gram-positive / Lanthipeptide,C=C(N)C1NC(=O)C(CC(C)C)NC(=O)C(CNC(=O)C(Cc2c[nH]c3ccccc23)NC(=O)C(N)CCC(=O)O)SC(C)NC1=O
+BGC0000503,Cinnamycin cyclic lanthipeptide core,RiPP_Lantipeptide,Streptomyces cinnamoneus,Gram-positive / PE-binding RiPP,CC1SC(C(=O)NC2CSCC(N)C(=O)NC(CC(=O)O)C(=O)N2)NC(=O)C(Cc2ccccc2)NC(=O)C(CCC(N)=O)NC1=O
+BGC0001140,Platensimycin,Terpene,Streptomyces platensis,Gram-positive / FabF inhibitor,CC12CCC(=O)C=C1CCC1C2CCC2(C)OC12CC(=O)Nc1cc(O)c(C(=O)O)c(O)c1
+BGC0000002,Abyssomicin C,PKS-I,Verrucosispora maris,Gram-positive / pABA biosynthesis inhibitor,CC1C=CC(=O)C23CC1C(O)=C2C(=O)C1(O)C(C)CC(C)C(O)C1O3
+BGC0000145,Salinosporamide A,Hybrid_NRPS_PKS,Salinispora tropica,Proteasome / Marine Actinomycete,CC1=CCC(C(C)(O)C2C(C)C(=O)OC23C(=O)NC3CCCl)C1
+BGC0000614,Thiostrepton thiazole-pyridine core,RiPP_Lantipeptide,Streptomyces azureus,Gram-positive / 50S ribosome,C=C(NC(=O)c1nc(-c2ccc(-c3csc(C(C)N)n3)c(-c3nc(C(=O)NC(C(=O)O)C(C)O)cs3)n2)cs1)C(N)=O
+BGC0000468,Bottromycin A2 amidine peptide,RiPP_Lantipeptide,Streptomyces bottropensis,MRSA & VRE / 50S A-site,COC(=O)CC(C(=O)NC(C1=NC(CC(C)C)C(=O)N2CCCC2C(C(NC(=O)C(C)c2cscn2)C(C)C)=N1)C(C)(C)C)C(C)C
+BGC0000240,Lomaiviticin diazofluorene monomer,PKS-II,Salinispora pacifica,Gram-positive / DNA-damaging,Cc1cc(O)c2c(c1)C(=O)c1cc3c(c(O)c1C2=O)C(=[N+]=[N-])C(O)C3O
+BGC0000234,Jadomycin B,PKS-II,Streptomyces venezuelae,Gram-positive / Angucycline,CCC(C)C1NC(=O)C2(O1)C1=C(C(=O)c3c(O)cccc3C1=O)c1cc(C)cc(O)c12
+BGC0000893,Chloramphenicol,NRPS,Streptomyces venezuelae,Broad-spectrum / 50S peptidyl transferase,O=C(NC(CO)C(O)c1ccc([N+](=O)[O-])cc1)C(Cl)Cl
+BGC0000182,Mupirocin (Pseudomonic acid A),PKS-I,Pseudomonas fluorescens,Gram-positive / IleRS inhibitor,CC(C=CC(=O)OCCCCCCCC(=O)O)CC1OC1CC1OC(CC(C)C(C)O)C(O)C1O
+BGC0000162,Fidaxomicin (Tiacumicin B) macrolactone,PKS-I,Dactylosporangium aurantiacum,Clostridioides difficile / RNAP,CCc1c(O)cc(O)c(Cl)c1C(=O)OC1C(O)C(C)OC(OC2C(C)=CC=CCC(O)C(C)=CC=CC(=O)OC(CC)C2C)C1O
+BGC0000388,Mannopeptimycin cyclic hexapeptide core,NRPS,Streptomyces hygroscopicus,Gram-positive / Lipid II binder,CC(C)CC1NC(=O)C(Cc2ccc(O)cc2)NC(=O)C(Cc2c[nH]c(=N)[nH]2)NC(=O)C(CO)NC(=O)C(Cc2ccccc2)NC(=O)CNC1=O
+BGC0000310,Bacitracin A thiazoline-macrocycle,NRPS,Bacillus licheniformis,Gram-positive / C55-isoprenyl pyrophosphate,CCC(C)C(N)C(=O)NC(Cc1ccccc1)C(=O)NC(CC(=O)O)C(=O)NC(Cc1c[nH]cn1)C(=O)NC(CC(N)=O)C(=O)NCCCC(NC(=O)C(CCC(=O)O)NC(=O)C(CC(C)C)NC(=O)C1CSC(C(N)C(C)CC)=N1)C(=O)O
+BGC0001153,Polymyxin B lipopeptide core,NRPS,Paenibacillus polymyxa,Gram-negative / LPS outer membrane,CCCCCC(C)CCC(=O)NC(CCN)C(=O)NC(C(=O)NC(CCN)C(=O)NC1CCNC(=O)C(C(C)O)NC(=O)C(CCN)NC(=O)C(CCN)NC(=O)C(CC(C)C)NC(=O)C(Cc2ccccc2)NC1=O)C(C)O
+BGC0000367,Gramicidin S pentapeptide dimer motif,NRPS,Aneurinibacillus migulanus,Gram-positive / Membrane active,CC(C)CC1NC(=O)C(CCCN)NC(=O)C(C(C)C)NC(=O)C2CCCN2C(=O)C(Cc2ccccc2)NC1=O
+BGC0000452,Tyrocidine A cyclic peptide motif,NRPS,Brevibacillus brevis,Gram-positive / Membrane disruptor,CC(C)CC1NC(=O)C(CCCN)NC(=O)C(C(C)C)NC(=O)C(Cc2ccc(O)cc2)NC(=O)C(CCC(N)=O)NC(=O)C(CC(N)=O)NC(=O)C(Cc2ccccc2)NC1=O
+BGC0000433,Surfactin C14 lipopeptide,NRPS,Bacillus velezensis,Amphiphilic biosurfactant antibacterial,CCCCCCCCCCCC1CC(=O)NC(CCC(=O)O)C(=O)NC(CC(C)C)C(=O)NC(CC(C)C)C(=O)NC(C(C)C)C(=O)NC(CC(=O)O)C(=O)NC(CC(C)C)C(=O)NC(CC(C)C)C(=O)O1
+BGC0001095,Fengycin lipopeptide core,NRPS,Bacillus amyloliquefaciens,Antifungal & Gram-positive active,C=C1OC(Cc2ccc(O)cc2)C(=O)NC(C(C)CC)C(=O)N2CCCC2NC(=O)C(CCC(N)=O)NC(=O)C(Cc2ccc(O)cc2)NC(=O)C(C(C)O)NC(=O)C(CCC(=O)O)NC(=O)C1NC(=O)C(CCCN)NC(=O)C(CCC(=O)O)NC(=O)CC(O)CCCCCCCCC
+BGC0000527,Mersacidin methyllanthionine macrocycle,RiPP_Lantipeptide,Bacillus amyloliquefaciens,MRSA / Lipid II transglycosylation,CCC(C)C1NC(=O)CNC(=O)C(N)C(C)SC(C(=O)NC(Cc2ccccc2)C(=O)NC(CCC(=O)O)C(=O)NC(CC(C)C)C(=O)NC=CS)NC1=O
+BGC0000520,Lacticin 481 lanthipeptide core,RiPP_Lantipeptide,Lactococcus lactis,Gram-positive / Class II lanthipeptide,CCC(C)C1NC(=O)C(C)SC(C(=O)NC(Cc2c[nH]cn2)C(=O)NC(CC(N)=O)C(=O)NC(CO)C(=O)O)NC(=O)C(Cc2c[nH]c3ccccc23)NC1=O
+BGC0000581,Microcin J25 lasso peptide motif,Bacteriocin,Escherichia coli,Gram-negative / RNAP secondary channel,CC(C)CC1NC(=O)C(C(C)C)NC(=O)C(C)NC(=O)CN(CC(=O)O)C(=O)CCC(NC(=O)CNC(=O)CN)C(=O)NC(Cc2ccccc2)C(=O)NC(Cc2c[nH]cn2)C(=O)NC(C(C)C)NC1=O
+BGC0000569,Plantazolicin linear azol(in)e peptide,Bacteriocin,Bacillus velezensis,Bacillus anthracis selective,Cc1coc(-c2coc(-c3coc(-c4csc(C(C(C)C)N(C)C)n4)n3)n2)n1
+BGC0001046,Streptolydigin tetramic acid,Hybrid_NRPS_PKS,Streptomyces lydicus,Gram-positive / RNAP inhibitor,CC1=CC(C)C(O)C(C)=CC2OC3(CC2C1)CC(C(=O)C1=C(O)C(C)N(C2OC(CO)C(O)C2O)C1=O)C(O)C(C)O3
+BGC0001070,Kirromycin (Mocimycin) core,Hybrid_NRPS_PKS,Streptomyces collinus,Bacterial EF-Tu inhibitor,CCC(C=CC=CC(=O)NCc1c(O)ccc(=O)n1C)C(O)C(C)C(=O)C=CC=CC1OC(C)(O)C(O)C(O)C1OC
+BGC0000660,Albaflavenone,Terpene,Streptomyces coelicolor,Sesquiterpene antibacterial ketone,CC1=CC(=O)C2CC3C(C)(C)CCC23C1
+BGC0000654,Pentalenolactone,Terpene,Streptomyces avermitilis,GAPDH inhibitor sesquiterpene,CC12CCC3C(=COC(=O)C31)C1OC12C(=O)O
+BGC0000835,Violacein,NRPS,Chromobacterium violaceum,Gram-positive membrane bisindole,O=C1NC(c2c[nH]c3ccccc23)=C(c2c[nH]c3ccc(O)cc23)C1=O
+BGC0000821,Rebeccamycin indolocarbazole,NRPS,Lechevalieria aerocolonigenes,DNA topoisomerase I antibacterial,COC1C(O)C(CO)OC(n2c3cc(Cl)ccc3c3c4c(c5c6cccc(Cl)c6[nH]c5c32)C(=O)NC4=O)C1O
+BGC0000827,Staurosporine aglycone (K252c),NRPS,Streptomyces staurosporeus,Indolocarbazole kinase/antibacterial,O=C1NCC2=C1C1=c3ccccc3=NC1=C1Nc3ccccc3C21
+BGC0000832,Pyrrolnitrin,NRPS,Pseudomonas pyrrocinia,Chlorinated phenylpyrrole antimicrobial,O=[N+]([O-])c1c(Cl)cccc1-c1c[nH]cc1Cl
+BGC0000260,Prodigiosin,Hybrid_NRPS_PKS,Serratia marcescens,Tripyrrole antibacterial pigment,CCCCCc1cc(C)c(C=C2N=C(c3ccc[nH]3)C=C2OC)[nH]1
+BGC0000703,Kanamycin A,PKS-I,Streptomyces kanamyceticus,Aminoglycoside / 30S ribosomal subunit,NCC1OC(OC2C(N)CC(N)C(OC3OC(CO)C(O)C(N)C3O)C2O)C(O)C(O)C1O

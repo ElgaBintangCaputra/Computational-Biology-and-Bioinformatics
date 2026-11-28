@@ -32,12 +32,12 @@ MODEL_PATH = PROJECT_DIR / "results" / "models" / "species_id_model.joblib"
 FASTA_RAW = PROJECT_DIR / "data" / "processed" / "coi_raw.fasta"
 
 st.set_page_config(
-    page_title="NusantaraBarcode | DNA Barcoding & Filogeni",
+    page_title="IchthyoCode | Filogenetika COI & Audit GenBank",
     page_icon="🐟",
     layout="wide",
 )
 
-st.title("🐟 NusantaraBarcode: DNA Barcoding & Filogeni Ikan Konsumsi Indonesia")
+st.title("🐟 IchthyoCode: Filogenetika molekuler penanda mitokondria COI, audit integritas anotasi GenBank, dan klasifikasi k-mer bebas-penjajaran pada 29 spesies ikan komersial Indonesia")
 st.caption("Bioinformatika Biodiversitas • Gen COI Mitokondria • MAFFT + IQ-TREE 2 + K2P + 6-mer ML")
 
 

@@ -1,4 +1,4 @@
-# 🐟 NusantaraBarcode: Automated COI DNA Barcoding, Phylogenetics, Population Genetics, & GenBank Audit for Indonesian Commercial Fishes
+# 🐟 IchthyoCode: Filogenetika molekuler penanda mitokondria COI, audit integritas anotasi GenBank, dan klasifikasi *k*-mer bebas-penjajaran pada 29 spesies ikan komersial Indonesia
 
 > **Bidang Riset:** Molecular Bioinformatics • DNA Barcoding • Molecular Evolution & Phylogenetics • Population Genetics • Automated Bio-HPC Workflows (`Snakemake`) • Alignment-Free Machine Learning  
 > **Cakupan Taksonomi:** **29 Spesies Ikan Konsumsi Utama Indonesia** (Segitiga Terumbu Karang / *Coral Triangle*) — Famili *Lutjanidae* (Kakap), *Epinephelidae* (Kerapu), & *Scombridae* (Tuna/Tongkol)

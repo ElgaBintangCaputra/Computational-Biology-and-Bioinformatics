@@ -1,4 +1,4 @@
-# 🌿 JamuNet: Network Pharmacology, Scaffold-Split QSAR Machine Learning, & 3D Cheminformatics of Indonesian Jamu Phytochemicals for Type 2 Diabetes
+# 🌿 JamuNet: Pemodelan farmakologi jaringan, penapisan *drug-likeness*, dan *scaffold-split QSAR* senyawa fitokimia tanaman jamu Indonesia terhadap target diabetes melitus tipe 2
 
 > **Bidang Riset:** Network Pharmacology • Systems Pharmacology • Cheminformatics & QSAR Machine Learning • In Silico Drug Discovery  
 > **Basis Data Terintegrasi:** PubChem PUG-REST • ChEMBL Bioactivity • Open Targets Platform (`MONDO_0005148`) • STRING PPI • g:Profiler • RDKit 3D (`ETKDGv3` + `MMFF94`)

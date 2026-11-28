@@ -20,12 +20,12 @@ TABLE_DIR = ROOT / "results" / "tables"
 FIG_DIR = ROOT / "results" / "figures"
 
 st.set_page_config(
-    page_title="NusantaraRhino | Integrated Javan Rhino PVA",
+    page_title="SondaicaPVA | Integrated Javan Rhino PVA",
     page_icon="🦏",
     layout="wide",
 )
 
-st.title("🦏 NusantaraRhino: Integrated Demographic, Genetic & Environmental PVA")
+st.title("🦏 SondaicaPVA: Pemodelan stokastik berbasis individu, dinamika genetika populasi, dan kopula bencana berkorelasi untuk evaluasi viabilitas jangka panjang badak jawa (Rhinoceros sondaicus)")
 st.caption(
     "Evaluating the Long-Term Viability of the Javan Rhinoceros (Rhinoceros sondaicus) • "
     "Individual-Based Stochastic Modeling (100 Years, 250 Monte Carlo Replicates/Scenario)"

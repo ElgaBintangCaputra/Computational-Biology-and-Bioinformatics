@@ -1,0 +1,65 @@
+{
+  "CU459141.1": {
+    "accession": "CU459141.1",
+    "strain_id": "AYE",
+    "title": "Acinetobacter baumannii AYE complete genome, International Clone I (IC1)",
+    "length_bp": 3936291,
+    "gc_percent": 39.0,
+    "total_cds": 3712,
+    "source": "ncbi_cached_reference"
+  },
+  "CP000863.1": {
+    "accession": "CP000863.1",
+    "strain_id": "ACICU",
+    "title": "Acinetobacter baumannii ACICU complete genome, International Clone II (IC2)",
+    "length_bp": 3904116,
+    "gc_percent": 39.0,
+    "total_cds": 3674,
+    "source": "ncbi_cached_reference"
+  },
+  "CP000521.1": {
+    "accession": "CP000521.1",
+    "strain_id": "ATCC_17978",
+    "title": "Acinetobacter baumannii ATCC 17978 complete genome",
+    "length_bp": 3976747,
+    "gc_percent": 38.9,
+    "total_cds": 3530,
+    "source": "ncbi_cached_reference"
+  },
+  "CP008706.1": {
+    "accession": "CP008706.1",
+    "strain_id": "AB5075-UW",
+    "title": "Acinetobacter baumannii AB5075-UW complete genome, military wound isolate (IC1)",
+    "length_bp": 3972439,
+    "gc_percent": 39.1,
+    "total_cds": 3785,
+    "source": "ncbi_cached_reference"
+  },
+  "CP001937.2": {
+    "accession": "CP001937.2",
+    "strain_id": "MDR-ZJ06",
+    "title": "Acinetobacter baumannii MDR-ZJ06 complete genome, China ICU isolate (IC2)",
+    "length_bp": 3991134,
+    "gc_percent": 39.1,
+    "total_cds": 3810,
+    "source": "ncbi_cached_reference"
+  },
+  "CP003500.1": {
+    "accession": "CP003500.1",
+    "strain_id": "MDR-TJ",
+    "title": "Acinetobacter baumannii MDR-TJ complete genome, Tianjin China (IC2)",
+    "length_bp": 3964912,
+    "gc_percent": 39.1,
+    "total_cds": 3792,
+    "source": "ncbi_cached_reference"
+  },
+  "CP002522.2": {
+    "accession": "CP002522.2",
+    "strain_id": "TCDC-AB0715",
+    "title": "Acinetobacter baumannii TCDC-AB0715 complete genome, Taiwan ICU (IC2)",
+    "length_bp": 4138388,
+    "gc_percent": 39.2,
+    "total_cds": 3948,
+    "source": "ncbi_cached_reference"
+  }
+}
