@@ -1,0 +1,5 @@
+# Mark generated interactive plots (Plotly / PyVis HTML exports) and static learning portal
+# so GitHub Linguist calculates the true source code distribution (>95% Python).
+*.html linguist-generated=true
+**/results/figures/*.html linguist-generated=true
+platform-belajar/** linguist-documentation=true
