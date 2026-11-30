@@ -8,11 +8,6 @@ __pycache__/
 *.pyc
 *.pyo
 
-# Project 1: data mentah & matriks besar (bisa diunduh ulang via 01_download_data.py)
-project1-tb-signature/data/raw/
-project1-tb-signature/data/processed/
-project1-tb-signature/results/models/*.joblib
-
 # Project 2: cache GenBank, alignment mentah, binary tools Windows, & model joblib
 project2-nusantara-barcode/data/raw/
 project2-nusantara-barcode/data/processed/

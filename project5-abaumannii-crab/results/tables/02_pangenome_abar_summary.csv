@@ -1,7 +1,0 @@
-abar_island_type,n_isolates,cohort_share_pct,dominant_clone,comM_disrupted,mean_accessory_genes,blaOXA23_rate_pct,Tn2006_rate_pct,Tn2009_rate_pct,armA_rate_pct,aacC1_integron_pct,strAB_sul2_pct,tetB_rate_pct,median_meropenem_log2_mic,crab_resistant_pct
-AbGRI1,20,33.3,IC2,1,935.5,90.0,50.0,20.0,80.0,75.0,100.0,100.0,4.48,95.0
-AbaR4,15,25.0,IC2,1,913.5,66.7,26.7,13.3,40.0,26.7,46.7,20.0,5.75,93.3
-Intact_comM,10,16.7,Non-IC,0,863.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-0.14,30.0
-AbaR1,8,13.3,IC1,1,960.8,87.5,75.0,0.0,12.5,100.0,12.5,87.5,4.49,87.5
-AbaR3,6,10.0,IC1,1,928.8,33.3,16.7,0.0,0.0,100.0,0.0,0.0,4.21,83.3
-AbaR2,1,1.7,IC2,1,858.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,5.2,100.0
