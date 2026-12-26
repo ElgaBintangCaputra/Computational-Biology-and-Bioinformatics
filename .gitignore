@@ -14,5 +14,6 @@ project2-nusantara-barcode/data/processed/
 project2-nusantara-barcode/tools/
 project2-nusantara-barcode/results/models/*.joblib
 
-# Project 3: cache JSON API (hasil tabel & grafik tetap ikut terunggah)
-project3-jamunet/data/cache/
+# Proyek arsip lokal (disimpan aman secara lokal, tidak dipublikasikan ke repo utama)
+project3-jamunet/
+NusantaraRhino/
