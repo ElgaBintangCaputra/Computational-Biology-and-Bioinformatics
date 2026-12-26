@@ -1,5 +1,5 @@
 # =====================================================================
-# config.yaml — Pusat pengaturan pipeline NusantaraBarcode
+# config.yaml — Pusat pengaturan pipeline IchthyoCode
 # ---------------------------------------------------------------------
 # Semua skrip di folder src/ membaca file ini. Kalau ingin mengganti
 # kelompok ikan, gen, atau filter, CUKUP ubah file ini — kode tidak perlu
@@ -7,12 +7,12 @@
 # lingkungan Bio-HPC (Snakemake/Nextflow juga memakai file config).
 # =====================================================================
 
-project_name: "NusantaraBarcode"
+project_name: "IchthyoCode"
 
 # --- Pengaturan NCBI Entrez -----------------------------------------
 entrez:
-  # NCBI mewajibkan alamat email. Ganti dengan email Anda sendiri.
-  email: "pelajar.smk@example.com"
+  # NCBI mewajibkan alamat email. Ganti dengan email Anda sebelum mengunduh ulang.
+  email: "researcher@example.com"
   # Jeda antar-permintaan (detik). Tanpa API key, NCBI membatasi
   # maksimal 3 permintaan/detik -> 0.4 detik sudah aman.
   delay_seconds: 0.4
@@ -60,7 +60,9 @@ phylogeny:
 ml:
   k: 6                     # panjang k-mer
   cv_folds: 3              # stratified k-fold cross-validation
+  cv_repeats: 5            # pengulangan RepeatedStratifiedKFold (5 x 3-fold = 15 evaluasi)
   random_state: 42
+  unknown_prob_threshold: 0.40  # batas minimum probabilitas RF agar tidak memaksa tebak spesies asing
 
 # --- Lokasi file -------------------------------------------------------
 paths:

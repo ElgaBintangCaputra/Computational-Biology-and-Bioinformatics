@@ -93,7 +93,7 @@ def main():
         hover_name="country",
         hover_data=["family", "jumlah_sekuens", "jumlah_spesies", "coord_source"],
         color_discrete_map={"Lutjanidae": "#d62728", "Epinephelidae": "#2ca02c", "Scombridae": "#1f77b4"},
-        title="Sebaran Geografis Sampel COI NusantaraBarcode (Fokus Indo-Pasifik)",
+        title="Sebaran Geografis Sampel COI IchthyoCode (Fokus Indo-Pasifik)",
         projection="natural earth",
     )
     fig.update_geos(center={"lat": 0, "lon": 118}, projection_scale=2.2)

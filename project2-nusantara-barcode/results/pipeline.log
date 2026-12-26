@@ -145,3 +145,84 @@ FJ237599.1|Epinephelus_malabaricus|Epinephelidae FJ237599.1 Epinephelus malabari
 11:41:12 [INFO] Selesai Langkah 5.
 23:02:38 [INFO] == Langkah 6: Peta Sebaran Geografis Sampel ==
 23:02:44 [INFO] Selesai Langkah 6 (224/229 sekuens terpetakan).
+20:42:12 [INFO] == Langkah 3b: Audit Presisi Median GenBank, Genetika Populasi, & Verifikasi ORF ==
+20:42:12 [INFO]   Audit Presisi GenBank (Median-Robust): 26 entri ditandai (3 spesimen direkomendasikan Exclude_From_Reference: ['PQ812464.1', 'PQ813508.1', 'PQ813541.1']).
+20:42:12 [INFO] 
+                                          seq_id  accession         nominal_species nominal_family  median_dist_to_own_species  mean_dist_to_own_species                               nearest_other_seq     nearest_other_species  min_dist_to_other                                                      status_audit     action_recommended
+PQ813541.1|Epinephelus_malabaricus|Epinephelidae PQ813541.1 Epinephelus malabaricus  Epinephelidae                      0.2127                    0.2019 GU673901.1|Lutjanus_argentimaculatus|Lutjanidae Lutjanus argentimaculatus             0.0000              Suspek Kuat Mislabel Spesimen (Identik Spesies Lain) Exclude_From_Reference
+PQ813508.1|Epinephelus_malabaricus|Epinephelidae PQ813508.1 Epinephelus malabaricus  Epinephelidae                      0.0990                    0.1332   PZ794527.1|Epinephelus_coioides|Epinephelidae      Epinephelus coioides             0.0973 Outlier Kongenerik / Suspek Misidentifikasi dalam Genus (>5% K2P) Exclude_From_Reference
+PQ812464.1|Epinephelus_malabaricus|Epinephelidae PQ812464.1 Epinephelus malabaricus  Epinephelidae                      0.2283                    0.2131            OR918623.1|Lutjanus_vitta|Lutjanidae            Lutjanus vitta             0.0697                           Outlier Lintas-Famili / Suspek Mislabel Exclude_From_Reference
+  PQ812607.1|Epinephelus_areolatus|Epinephelidae PQ812607.1   Epinephelus areolatus  Epinephelidae                      0.0556                    0.0421   MN708861.1|Epinephelus_bleekeri|Epinephelidae      Epinephelus bleekeri             0.1370 Divergensi Intraspesifik Tinggi (Kompleks Kriptik / Filogeografi)        Review_Taxonomy
+         PX363004.1|Thunnus_albacares|Scombridae PX363004.1       Thunnus albacares     Scombridae                      0.0016                    0.0027            PQ813543.1|Thunnus_obesus|Scombridae            Thunnus obesus             0.0016              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+         PX363003.1|Thunnus_albacares|Scombridae PX363003.1       Thunnus albacares     Scombridae                      0.0016                    0.0014            PQ813543.1|Thunnus_obesus|Scombridae            Thunnus obesus             0.0000              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+         PX363002.1|Thunnus_albacares|Scombridae PX363002.1       Thunnus albacares     Scombridae                      0.0032                    0.0041            PQ813543.1|Thunnus_obesus|Scombridae            Thunnus obesus             0.0032              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+         PX363001.1|Thunnus_albacares|Scombridae PX363001.1       Thunnus albacares     Scombridae                      0.0016                    0.0014            PQ813543.1|Thunnus_obesus|Scombridae            Thunnus obesus             0.0000              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+         PX363000.1|Thunnus_albacares|Scombridae PX363000.1       Thunnus albacares     Scombridae                      0.0016                    0.0014            PQ813543.1|Thunnus_obesus|Scombridae            Thunnus obesus             0.0000              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+         PX362999.1|Thunnus_albacares|Scombridae PX362999.1       Thunnus albacares     Scombridae                      0.0016                    0.0014            PQ813543.1|Thunnus_obesus|Scombridae            Thunnus obesus             0.0000              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+         PX362998.1|Thunnus_albacares|Scombridae PX362998.1       Thunnus albacares     Scombridae                      0.0032                    0.0041            PQ813543.1|Thunnus_obesus|Scombridae            Thunnus obesus             0.0032              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+         PX362997.1|Thunnus_albacares|Scombridae PX362997.1       Thunnus albacares     Scombridae                      0.0016                    0.0027            PQ813543.1|Thunnus_obesus|Scombridae            Thunnus obesus             0.0016              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+            PX363011.1|Thunnus_obesus|Scombridae PX363011.1          Thunnus obesus     Scombridae                      0.0000                    0.0014         PX363003.1|Thunnus_albacares|Scombridae         Thunnus albacares             0.0032              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+            PX363010.1|Thunnus_obesus|Scombridae PX363010.1          Thunnus obesus     Scombridae                      0.0000                    0.0014         PX363003.1|Thunnus_albacares|Scombridae         Thunnus albacares             0.0032              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+            PX363009.1|Thunnus_obesus|Scombridae PX363009.1          Thunnus obesus     Scombridae                      0.0000                    0.0014         PX363003.1|Thunnus_albacares|Scombridae         Thunnus albacares             0.0032              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+            PX363008.1|Thunnus_obesus|Scombridae PX363008.1          Thunnus obesus     Scombridae                      0.0016                    0.0027         PX363003.1|Thunnus_albacares|Scombridae         Thunnus albacares             0.0047              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+            PX363007.1|Thunnus_obesus|Scombridae PX363007.1          Thunnus obesus     Scombridae                      0.0000                    0.0014         PX363003.1|Thunnus_albacares|Scombridae         Thunnus albacares             0.0032              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+            PX363006.1|Thunnus_obesus|Scombridae PX363006.1          Thunnus obesus     Scombridae                      0.0000                    0.0014         PX363003.1|Thunnus_albacares|Scombridae         Thunnus albacares             0.0032              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+            PQ813544.1|Thunnus_obesus|Scombridae PQ813544.1          Thunnus obesus     Scombridae                      0.0047                    0.0045         PX363003.1|Thunnus_albacares|Scombridae         Thunnus albacares             0.0016              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+            PQ813543.1|Thunnus_obesus|Scombridae PQ813543.1          Thunnus obesus     Scombridae                      0.0032                    0.0032         PX363003.1|Thunnus_albacares|Scombridae         Thunnus albacares             0.0000              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+          PX802357.1|Thunnus_alalunga|Scombridae PX802357.1        Thunnus alalunga     Scombridae                      0.0000                    0.0013         PX363003.1|Thunnus_albacares|Scombridae         Thunnus albacares             0.0127              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+          OQ385548.1|Thunnus_alalunga|Scombridae OQ385548.1        Thunnus alalunga     Scombridae                      0.0000                    0.0013         PX363003.1|Thunnus_albacares|Scombridae         Thunnus albacares             0.0127              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+          MT889073.1|Thunnus_alalunga|Scombridae MT889073.1        Thunnus alalunga     Scombridae                      0.0047                    0.0051         PX363003.1|Thunnus_albacares|Scombridae         Thunnus albacares             0.0176              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+          MT889075.1|Thunnus_alalunga|Scombridae MT889075.1        Thunnus alalunga     Scombridae                      0.0000                    0.0013         PX363003.1|Thunnus_albacares|Scombridae         Thunnus albacares             0.0128              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+          MT889074.1|Thunnus_alalunga|Scombridae MT889074.1        Thunnus alalunga     Scombridae                      0.0016                    0.0025         PX363003.1|Thunnus_albacares|Scombridae         Thunnus albacares             0.0144              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+          PX481760.1|Thunnus_alalunga|Scombridae PX481760.1        Thunnus alalunga     Scombridae                      0.0000                    0.0013         PX363003.1|Thunnus_albacares|Scombridae         Thunnus albacares             0.0098              Introgresi / Divergensi Dangkal Kongenerik (Thunnus) Require_Nuclear_Marker
+20:42:13 [INFO]   Rata-rata pi per spesies: Raw=0.00802 -> Post-Audit=0.00455 | Rata-rata Hd: Raw=0.772 -> Post-Audit=0.770
+20:42:13 [INFO]   Dampak Audit GenBank (Before vs After):
+                               Metrik Sebelum_Audit_Raw Sesudah_Audit_Clean
+                       Jumlah Sekuens               229                 226
+    Rata-rata Jarak Intraspesifik K2P            0.0086              0.0046
+     Maksimum Jarak Intraspesifik K2P            0.2304              0.0607
+    Rata-rata Jarak Interspesifik K2P            0.1998                 0.2
+            Rasio Inter/Intra K2P (x)              23.1                43.3
+       Spesies dengan Barcode Gap > 0             25/29               27/29
+  Rata-rata Keragaman Nukleotida (pi)           0.00802             0.00455
+E. malabaricus pi (distorsi mislabel)           0.10199             0.00126
+     E. malabaricus Barcode Gap (K2P)           -0.2304              0.0312
+L. argentimaculatus Barcode Gap (K2P)           -0.0032              0.1071
+20:42:13 [INFO]   Statistik Posisi Kodon & Verifikasi ORF Mitokondria:
+Posisi_Kodon  Jumlah_Situs  Situs_Polimorfik  Persen_Polimorfik  GC_Persen  ORF_Frame_Terpilih  Total_Internal_Stop_ORF
+    Posisi 1           212                54               25.5       57.9                   1                        0
+    Posisi 2           212                16                7.5       43.8                   1                        0
+    Posisi 3           212               206               97.2       38.9                   1                        0
+20:42:16 [INFO] Selesai Langkah 3b.
+20:43:13 [INFO] == Langkah 4: Rekonstruksi Pohon Filogenetik (Medoid Bersih & Uji Monofili) ==
+20:43:38 [INFO]   Perwakilan medoid bersih Epinephelus malabaricus terpilih: JN313043.1
+20:43:38 [INFO] Menjalankan IQ-TREE 2: C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\tools\iqtree-2.3.6-Windows\bin\iqtree2.exe -s C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species_input.fasta -m MFP -B 1000 -T AUTO -seed 42 -pre C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species -redo -quiet
+20:43:48 [INFO] == Langkah 5: Identifikasi Spesies Bebas-Alignment (6-mer + ML, Ablasi Audit & Open-Set) ==
+20:43:58 [INFO] == Langkah 6: Peta Sebaran Geografis Sampel ==
+20:44:02 [INFO] Selesai Langkah 6 (224/229 sekuens terpetakan).
+20:44:26 [INFO] == Langkah 4: Rekonstruksi Pohon Filogenetik (Medoid Bersih & Uji Monofili) ==
+20:44:53 [INFO]   Perwakilan medoid bersih Epinephelus malabaricus terpilih: JN313043.1
+20:44:53 [INFO] Menjalankan IQ-TREE 2: C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\tools\iqtree-2.3.6-Windows\bin\iqtree2.exe -s C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species_input.fasta -m MFP -B 1000 -T AUTO -seed 42 -pre C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species -redo -quiet
+20:45:00 [INFO] Performa Model Pasca-Audit (5x3-Fold Repeated CV, n=226):
+                             Model  CV_Accuracy  CV_Accuracy_SD  Macro_F1  Macro_F1_SD
+        Linear SVM (L2-Norm 6-mer)       0.9911          0.0065    0.9910       0.0068
+             Random Forest (6-mer)       0.9867          0.0123    0.9860       0.0141
+1-NN Cosine (Baseline mirip BLAST)       0.9743          0.0106    0.9685       0.0143
+20:45:00 [INFO] Studi Ablasi Dampak Audit GenBank:
+                                                Dataset_Regime  N_Sekuens                              Model  CV_Accuracy  CV_Accuracy_SD  Macro_F1  Macro_F1_SD
+             1. Raw GenBank (n=229, Sebelum Pembersihan Audit)        229 1-NN Cosine (Baseline mirip BLAST)       0.9537          0.0178    0.9456       0.0221
+             1. Raw GenBank (n=229, Sebelum Pembersihan Audit)        229         Linear SVM (L2-Norm 6-mer)       0.9781          0.0118    0.9768       0.0119
+             1. Raw GenBank (n=229, Sebelum Pembersihan Audit)        229              Random Forest (6-mer)       0.9703          0.0144    0.9692       0.0151
+2. Post-Audit Clean (n=226, Tanpa 3 Spesimen Mislabel/Outlier)        226 1-NN Cosine (Baseline mirip BLAST)       0.9743          0.0106    0.9685       0.0143
+2. Post-Audit Clean (n=226, Tanpa 3 Spesimen Mislabel/Outlier)        226         Linear SVM (L2-Norm 6-mer)       0.9911          0.0065    0.9910       0.0068
+2. Post-Audit Clean (n=226, Tanpa 3 Spesimen Mislabel/Outlier)        226              Random Forest (6-mer)       0.9867          0.0123    0.9860       0.0141
+              3. Post-Audit + Thunnus Complex Resolved (n=226)        226 1-NN Cosine (Baseline mirip BLAST)       1.0000          0.0000    1.0000       0.0000
+              3. Post-Audit + Thunnus Complex Resolved (n=226)        226         Linear SVM (L2-Norm 6-mer)       1.0000          0.0000    1.0000       0.0000
+              3. Post-Audit + Thunnus Complex Resolved (n=226)        226              Random Forest (6-mer)       0.9974          0.0074    0.9970       0.0083
+20:45:05 [INFO] Kalibrasi Open-Set Unknown Rejection: cosine_thr=0.85 (intra_p05=0.9665, inter_p95=0.9306, rf_prob_thr=0.4)
+20:45:06 [INFO] Model produksi final disimpan (n=226 bersih, mengecualikan ['PQ812464.1', 'PQ813508.1', 'PQ813541.1']).
+20:45:06 [INFO] Selesai Langkah 5.
+20:45:29 [INFO] Menjalankan IQ-TREE 2: C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\tools\iqtree-2.3.6-Windows\bin\iqtree2.exe -s C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_full_input.fasta -m MFP -B 1000 -T AUTO -seed 42 -pre C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_full -redo -quiet
+20:53:20 [INFO]   Uji Monofili IQ-TREE 2: Raw=25/29 -> Pasca-Audit=27/29 spesies membentuk klad monofiletik murni.
+20:53:20 [INFO] IQ-TREE ModelFinder: Best-fit model according to BIC: TVM+F+I+G4
+20:53:20 [INFO] Selesai Langkah 4.

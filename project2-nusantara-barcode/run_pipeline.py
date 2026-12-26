@@ -1,9 +1,9 @@
 """
 run_pipeline.py
 ===============
-ORKESTRATOR PIPELINE NusantaraBarcode (berbasis config.yaml).
-Menjalankan langkah 1 -> 6 secara berurutan dengan logging dan fitur lewati-jika-sudah-ada
-(mirip cara kerja Snakemake/Nextflow di lingkungan Bio-HPC).
+ORKESTRATOR PIPELINE IchthyoCode (berbasis config.yaml).
+Menjalankan langkah 1 -> 6 secara berurutan (dengan audit GenBank sebelum filogenetika
+agar medoid spesies bersih!) dengan logging dan fitur lewati-jika-sudah-ada.
 
 Penggunaan:
   python run_pipeline.py          # jalankan langkah yang outputnya belum ada
@@ -13,7 +13,6 @@ Penggunaan:
 import argparse
 import subprocess
 import sys
-from pathlib import Path
 
 from src.common import PROJECT_DIR, get_paths, load_config, setup_logger
 
@@ -21,8 +20,8 @@ STEPS = [
     ("01_fetch_sequences.py", "tables", "01_sequence_metadata.csv"),
     ("02_align.py", "processed", "coi_aligned_trimmed.fasta"),
     ("03_distance_barcode_gap.py", "tables", "03_barcode_gap_per_species.csv"),
-    ("04_phylogeny.py", "figures", "04_species_tree_ml.png"),
     ("03b_diversity_selection.py", "tables", "03b_genbank_audit.csv"),
+    ("04_phylogeny.py", "figures", "04_species_tree_ml.png"),
     ("05_ml_species_id.py", "tables", "05_ml_comparison.csv"),
     ("06_map.py", "figures", "06_sampling_map.html"),
 ]
@@ -53,7 +52,7 @@ def main():
         if res.returncode != 0:
             raise SystemExit(f"Pipeline berhenti pada {script} (exit code {res.returncode})")
 
-    logger.info("Pipeline NusantaraBarcode selesai seluruhnya! Jalankan `streamlit run app.py`.")
+    logger.info("Pipeline IchthyoCode selesai seluruhnya! Jalankan `streamlit run app.py`.")
 
 
 if __name__ == "__main__":

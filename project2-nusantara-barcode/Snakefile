@@ -1,8 +1,8 @@
 # =====================================================================
-# Snakefile — Contoh Alur Bio-HPC (Linux / Cluster Slurm)
+# Snakefile — Alur Bio-HPC IchthyoCode (Linux / Cluster Slurm)
 # Catatan: Di Windows, gunakan `python run_pipeline.py`.
-# File ini menunjukkan bagaimana pipeline yang sama dijalankan secara
-# paralel dan reprodusibel di server Linux / cluster Bio-HPC dengan Snakemake.
+# Urutan DAG: 01 fetch -> 02 align -> 03 K2P -> 03b audit & PopGen
+#          -> 04 phylogeny (medoid bersih) -> 05 ML 6-mer -> 06 map.
 # =====================================================================
 
 configfile: "config.yaml"
@@ -10,9 +10,11 @@ configfile: "config.yaml"
 rule all:
     input:
         "results/tables/03_barcode_gap_per_species.csv",
+        "results/tables/03b_audit_impact_summary.csv",
         "results/figures/04_species_tree_ml.png",
-        "results/tables/03b_genbank_audit.csv",
+        "results/tables/03b_monophyly_check.csv",
         "results/tables/05_ml_comparison.csv",
+        "results/tables/05_ml_ablation_audit.csv",
         "results/figures/06_sampling_map.html"
 
 rule fetch_sequences:
@@ -41,26 +43,28 @@ rule distance_and_gap:
     shell:
         "python src/03_distance_barcode_gap.py"
 
-rule phylogeny:
+rule diversity_and_audit:
     input:
         aln="data/processed/coi_aligned_trimmed.fasta",
         mat="results/tables/03_k2p_distance_matrix.csv"
     output:
-        png="results/figures/04_species_tree_ml.png",
-        tree="results/trees/iqtree_full.treefile"
-    threads: 4
+        audit="results/tables/03b_genbank_audit.csv",
+        impact="results/tables/03b_audit_impact_summary.csv"
     shell:
-        "python src/04_phylogeny.py"
+        "python src/03b_diversity_selection.py"
 
-rule diversity_and_audit:
+rule phylogeny:
     input:
         aln="data/processed/coi_aligned_trimmed.fasta",
         mat="results/tables/03_k2p_distance_matrix.csv",
-        tree="results/trees/iqtree_full.treefile"
+        audit="results/tables/03b_genbank_audit.csv"
     output:
-        "results/tables/03b_genbank_audit.csv"
+        png="results/figures/04_species_tree_ml.png",
+        tree="results/trees/iqtree_full.treefile",
+        mono="results/tables/03b_monophyly_check.csv"
+    threads: 4
     shell:
-        "python src/03b_diversity_selection.py"
+        "python src/04_phylogeny.py"
 
 rule ml_species_id:
     input:

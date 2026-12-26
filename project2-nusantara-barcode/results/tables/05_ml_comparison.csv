@@ -1,4 +1,4 @@
-Model,CV_Accuracy,Macro_F1
-Random Forest (6-mer),0.9738,0.9736
-1-NN Cosine (Baseline mirip BLAST),0.9607,0.9584
-Linear SVM (6-mer),0.9214,0.9013
+Model,CV_Accuracy,CV_Accuracy_SD,Macro_F1,Macro_F1_SD
+Linear SVM (L2-Norm 6-mer),0.9911,0.0065,0.991,0.0068
+Random Forest (6-mer),0.9867,0.0123,0.986,0.0141
+1-NN Cosine (Baseline mirip BLAST),0.9743,0.0106,0.9685,0.0143

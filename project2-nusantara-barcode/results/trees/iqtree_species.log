@@ -3,237 +3,219 @@ Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
 Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
 
 Host:    LAPTOP-AF13Q80H (AVX2, FMA3, 7 GB RAM)
-Command: C:\Users\asuss\.gemini\antigravity\scratch\portofolio-bioinfo\project2-nusantara-barcode\tools\iqtree-2.3.6-Windows\bin\iqtree2.exe -s C:\Users\asuss\.gemini\antigravity\scratch\portofolio-bioinfo\project2-nusantara-barcode\results\trees\iqtree_species_input.fasta -m MFP -B 1000 -T AUTO -pre C:\Users\asuss\.gemini\antigravity\scratch\portofolio-bioinfo\project2-nusantara-barcode\results\trees\iqtree_species -redo -quiet
-Seed:    497380 (Using SPRNG - Scalable Parallel Random Number Generator)
-Time:    Sat Nov 21 22:09:12 2026
+Command: C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\tools\iqtree-2.3.6-Windows\bin\iqtree2.exe -s C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species_input.fasta -m MFP -B 1000 -T AUTO -seed 42 -pre C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species -redo -quiet
+Seed:    42 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Dec 25 20:44:53 2026
 Kernel:  AVX+FMA - auto-detect threads (8 CPU cores detected)
 
-Reading alignment file C:\Users\asuss\.gemini\antigravity\scratch\portofolio-bioinfo\project2-nusantara-barcode\results\trees\iqtree_species_input.fasta ... Fasta format detected
-Reading fasta file: done in 0.0019391 secs
+Reading alignment file C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species_input.fasta ... Fasta format detected
+Reading fasta file: done in 0.00288 secs
 Alignment most likely contains DNA/RNA sequences
-Alignment has 29 sequences with 636 columns, 251 distinct patterns
-222 parsimony-informative, 20 singleton sites, 394 constant sites
+Alignment has 29 sequences with 636 columns, 243 distinct patterns
+221 parsimony-informative, 16 singleton sites, 399 constant sites
                                          Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 4.57e-005 secs
-   1  Lutjanus_argentimaculatus|Lutjanidae       0.00%    passed     28.01%
-   2  Lutjanus_malabaricus|Lutjanidae            0.00%    passed     85.29%
-   3  Lutjanus_erythropterus|Lutjanidae          0.00%    passed     91.18%
-   4  Lutjanus_johnii|Lutjanidae                 0.00%    passed     92.54%
-   5  Lutjanus_sebae|Lutjanidae                  0.00%    passed     83.83%
-   6  Lutjanus_gibbus|Lutjanidae                 0.00%    passed     86.27%
-   7  Lutjanus_bohar|Lutjanidae                  0.00%    passed     63.27%
-   8  Lutjanus_fulvus|Lutjanidae                 0.00%    passed     94.90%
-   9  Lutjanus_russellii|Lutjanidae              0.00%    passed     98.45%
-  10  Lutjanus_vitta|Lutjanidae                  0.00%    passed     98.28%
-  11  Pristipomoides_multidens|Lutjanidae        0.00%    passed     96.28%
-  12  Epinephelus_coioides|Epinephelidae         0.00%    passed     93.77%
-  13  Epinephelus_malabaricus|Epinephelidae      0.00%    passed     32.52%
-  14  Epinephelus_fuscoguttatus|Epinephelidae    0.00%    passed     21.30%
-  15  Epinephelus_lanceolatus|Epinephelidae      0.00%    passed     82.81%
-  16  Epinephelus_areolatus|Epinephelidae        0.00%    passed     91.03%
-  17  Epinephelus_bleekeri|Epinephelidae         0.00%    passed     88.45%
-  18  Plectropomus_leopardus|Epinephelidae       0.00%    passed     63.93%
-  19  Plectropomus_maculatus|Epinephelidae       0.00%    passed     66.12%
-  20  Cromileptes_altivelis|Epinephelidae        0.00%    passed     83.35%
-  21  Cephalopholis_miniata|Epinephelidae        0.00%    passed     77.08%
-  22  Thunnus_albacares|Scombridae               0.00%    passed     98.42%
-  23  Thunnus_obesus|Scombridae                  0.00%    passed     98.31%
-  24  Thunnus_alalunga|Scombridae                0.00%    passed     99.52%
-  25  Katsuwonus_pelamis|Scombridae              0.94%    passed     79.42%
-  26  Euthynnus_affinis|Scombridae               0.00%    passed     50.20%
-  27  Auxis_thazard|Scombridae                   0.00%    passed     96.73%
-  28  Rastrelliger_kanagurta|Scombridae          0.00%    passed     40.03%
-  29  Scomberomorus_commerson|Scombridae         2.83%    passed     75.49%
-****  TOTAL                                      0.13%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+Analyzing sequences: done in 0.0004436 secs
+   1  Lutjanus_argentimaculatus|Lutjanidae       0.00%    passed     24.50%
+   2  Lutjanus_malabaricus|Lutjanidae            0.00%    passed     82.04%
+   3  Lutjanus_erythropterus|Lutjanidae          0.00%    passed     88.47%
+   4  Lutjanus_johnii|Lutjanidae                 0.00%    passed     91.49%
+   5  Lutjanus_sebae|Lutjanidae                  0.00%    passed     82.88%
+   6  Lutjanus_gibbus|Lutjanidae                 0.00%    passed     88.77%
+   7  Lutjanus_bohar|Lutjanidae                  0.00%    passed     66.70%
+   8  Lutjanus_fulvus|Lutjanidae                 0.63%    passed     90.95%
+   9  Lutjanus_russellii|Lutjanidae              0.00%    passed     98.89%
+  10  Lutjanus_vitta|Lutjanidae                  0.00%    passed     97.47%
+  11  Pristipomoides_multidens|Lutjanidae        0.00%    passed     99.18%
+  12  Epinephelus_coioides|Epinephelidae         0.00%    passed     95.43%
+  13  Epinephelus_malabaricus|Epinephelidae      0.00%    passed     96.85%
+  14  Epinephelus_fuscoguttatus|Epinephelidae    0.00%    passed     18.98%
+  15  Epinephelus_lanceolatus|Epinephelidae      0.00%    passed     85.21%
+  16  Epinephelus_areolatus|Epinephelidae        0.00%    passed     89.23%
+  17  Epinephelus_bleekeri|Epinephelidae         0.00%    passed     95.29%
+  18  Plectropomus_leopardus|Epinephelidae       0.00%    passed     68.28%
+  19  Plectropomus_maculatus|Epinephelidae       0.00%    passed     70.86%
+  20  Cromileptes_altivelis|Epinephelidae        0.00%    passed     93.36%
+  21  Cephalopholis_miniata|Epinephelidae        0.00%    passed     79.75%
+  22  Thunnus_albacares|Scombridae               0.00%    passed     97.39%
+  23  Thunnus_obesus|Scombridae                  0.00%    passed     97.32%
+  24  Thunnus_alalunga|Scombridae                0.00%    passed     99.16%
+  25  Katsuwonus_pelamis|Scombridae              0.94%    passed     83.60%
+  26  Euthynnus_affinis|Scombridae               0.00%    passed     49.48%
+  27  Auxis_thazard|Scombridae                   0.00%    passed     95.23%
+  28  Rastrelliger_kanagurta|Scombridae          0.00%    passed     41.03%
+  29  Scomberomorus_commerson|Scombridae         0.00%    passed     89.65%
+****  TOTAL                                      0.05%  0 sequences failed composition chi2 test (p-value<5%; df=3)
 
 
-Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.003 seconds
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.006 seconds
 Measuring multi-threading efficiency up to 8 CPU cores
 Increase to 10 rounds for branch lengths
-379 trees examined
-Threads: 1 / Time: 8.013 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -7821
-Threads: 2 / Time: 6.333 sec / Speedup: 1.265 / Efficiency: 63% / LogL: -7821
-Threads: 3 / Time: 6.689 sec / Speedup: 1.198 / Efficiency: 40% / LogL: -7821
+350 trees examined
+Threads: 1 / Time: 8.007 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -7926
+Threads: 2 / Time: 6.419 sec / Speedup: 1.247 / Efficiency: 62% / LogL: -7926
+Threads: 3 / Time: 5.614 sec / Speedup: 1.426 / Efficiency: 48% / LogL: -7926
 BEST NUMBER OF THREADS: 2
 
 Perform fast likelihood tree search using GTR+I+G model...
 Estimate model parameters (epsilon = 5.000)
 Perform nearest neighbor interchange...
 Estimate model parameters (epsilon = 1.000)
-1. Initial log-likelihood: -5918.353
-2. Current log-likelihood: -5914.060
-3. Current log-likelihood: -5909.033
-4. Current log-likelihood: -5905.459
-5. Current log-likelihood: -5899.749
-6. Current log-likelihood: -5892.804
-7. Current log-likelihood: -5890.346
-Optimal log-likelihood: -5890.074
-Rate parameters:  A-C: 1.88398  A-G: 18.69126  A-T: 4.72446  C-G: 0.95324  C-T: 26.31985  G-T: 1.00000
-Base frequencies:  A: 0.243  C: 0.283  G: 0.188  T: 0.286
-Proportion of invariable sites: 0.603
-Gamma shape alpha: 1.278
-Parameters optimization took 7 rounds (0.130 sec)
-Time for fast ML tree search: 0.272 seconds
+1. Initial log-likelihood: -5940.103
+2. Current log-likelihood: -5935.320
+3. Current log-likelihood: -5929.894
+4. Current log-likelihood: -5925.480
+5. Current log-likelihood: -5916.682
+6. Current log-likelihood: -5910.249
+7. Current log-likelihood: -5909.151
+Optimal log-likelihood: -5908.995
+Rate parameters:  A-C: 1.99123  A-G: 18.81390  A-T: 4.58468  C-G: 0.60635  C-T: 24.06458  G-T: 1.00000
+Base frequencies:  A: 0.244  C: 0.282  G: 0.187  T: 0.287
+Proportion of invariable sites: 0.615
+Gamma shape alpha: 1.506
+Parameters optimization took 7 rounds (0.101 sec)
+Time for fast ML tree search: 0.217 seconds
 
 NOTE: ModelFinder requires 3 MB RAM!
 ModelFinder will test up to 484 DNA models (sample size: 636 epsilon: 0.100) ...
  No. Model         -LnL         df  AIC          AICc         BIC
-  1  GTR+F         7053.519     63  14233.039    14247.137    14513.716
-  2  GTR+F+I       5990.515     64  12109.030    12123.601    12394.163
-  3  GTR+F+G4      5936.315     64  12000.629    12015.200    12285.762
-  4  GTR+F+I+G4    5890.085     65  11910.170    11925.223    12199.758
-  5  GTR+F+R2      5954.051     65  12038.102    12053.155    12327.690
-  6  GTR+F+R3      5903.130     67  11940.261    11956.303    12238.759
-  7  GTR+F+R4      5890.867     69  11919.734    11936.801    12227.143
-  8  GTR+F+R5      5890.348     71  11922.697    11940.824    12239.016
- 14  GTR+F+I+R2    5902.130     66  11936.260    11951.803    12230.303
- 15  GTR+F+I+R3    5886.045     68  11908.090    11924.640    12211.043
- 16  GTR+F+I+R4    5885.772     70  11911.543    11929.136    12223.407
- 26  SYM+I+G4      5915.776     62  11955.552    11969.186    12231.775
- 48  TVM+F+I+G4    5893.522     64  11915.044    11929.615    12200.177
- 70  TVMe+I+G4     5940.983     61  12003.965    12017.143    12275.732
- 92  TIM3+F+I+G4   5904.667     63  11935.333    11949.431    12216.011
-114  TIM3e+I+G4    5948.270     60  12016.540    12029.270    12283.852
-136  TIM2+F+I+G4   5896.553     63  11919.106    11933.204    12199.783
-158  TIM2e+I+G4    5922.780     60  11965.560    11978.291    12232.872
-180  TIM+F+I+G4    5906.399     63  11938.799    11952.897    12219.476
-202  TIMe+I+G4     5950.491     60  12020.982    12033.713    12288.294
-224  TPM3u+F+I+G4  5907.898     62  11939.795    11953.429    12216.018
-246  TPM3+I+G4     5974.503     59  12067.007    12079.298    12329.864
-268  TPM2u+F+I+G4  5900.278     62  11924.555    11938.189    12200.777
-290  TPM2+I+G4     5948.898     59  12015.796    12028.088    12278.653
-312  K3Pu+F+I+G4   5909.978     62  11943.955    11957.589    12220.178
-334  K3P+I+G4      5977.960     59  12073.921    12086.213    12336.778
-356  TN+F+I+G4     5910.368     62  11944.736    11958.370    12220.959
-378  TNe+I+G4      5954.283     59  12026.565    12038.857    12289.422
-400  HKY+F+I+G4    5913.881     61  11949.763    11962.940    12221.530
-422  K2P+I+G4      5981.456     58  12078.911    12090.772    12337.313
-444  F81+F+I+G4    6423.811     60  12967.623    12980.353    13234.935
-466  JC+I+G4       6506.365     57  13126.730    13138.169    13380.676
+  1  GTR+F         7081.555     63  14289.110    14303.208    14569.788
+  2  GTR+F+I       5994.224     64  12116.448    12131.019    12401.581
+  3  GTR+F+G4      5954.183     64  12036.366    12050.937    12321.499
+  4  GTR+F+I+G4    5908.966     65  11947.932    11962.985    12237.520
+  5  GTR+F+R2      5966.819     65  12063.638    12078.691    12353.226
+  6  GTR+F+R3      5915.713     67  11965.426    11981.468    12263.924
+  7  GTR+F+R4      5908.075     69  11954.149    11971.216    12261.558
++R5 reinitialized from +R4 with factor 0.500
++R5 reinitialized from +R4 with factor 0.250
++R5 reinitialized from +R4 with factor 0.125
+  8  GTR+F+R5      5908.123     71  11958.246    11976.374    12274.565
+ 14  GTR+F+I+R2    5918.859     66  11969.718    11985.262    12263.762
+ 15  GTR+F+I+R3    5905.752     68  11947.503    11964.053    12250.457
+ 16  GTR+F+I+R4    5905.608     70  11951.217    11968.810    12263.081
+ 26  SYM+I+G4      5934.982     62  11993.965    12007.598    12270.187
+ 48  TVM+F+I+G4    5910.971     64  11949.942    11964.513    12235.075
+ 70  TVMe+I+G4     5957.180     61  12036.360    12049.538    12308.127
+ 92  TIM3+F+I+G4   5925.187     63  11976.374    11990.472    12257.051
+114  TIM3e+I+G4    5970.509     60  12061.017    12073.747    12328.329
+136  TIM2+F+I+G4   5915.856     63  11957.712    11971.810    12238.390
+158  TIM2e+I+G4    5942.713     60  12005.426    12018.156    12272.737
+180  TIM+F+I+G4    5928.631     63  11983.261    11997.359    12263.939
+202  TIMe+I+G4     5974.650     60  12069.300    12082.031    12336.612
+224  TPM3u+F+I+G4  5926.971     62  11977.943    11991.576    12254.165
+246  TPM3+I+G4     5993.394     59  12104.789    12117.080    12367.645
+268  TPM2u+F+I+G4  5918.024     62  11960.048    11973.681    12236.270
+290  TPM2+I+G4     5965.503     59  12049.007    12061.299    12311.864
+312  K3Pu+F+I+G4   5930.647     62  11985.294    11998.927    12261.516
+334  K3P+I+G4      5998.570     59  12115.141    12127.432    12377.997
+356  TN+F+I+G4     5932.071     62  11988.142    12001.776    12264.364
+378  TNe+I+G4      5978.026     59  12074.052    12086.344    12336.909
+400  HKY+F+I+G4    5934.003     61  11990.006    12003.184    12261.773
+422  K2P+I+G4      6001.505     58  12119.010    12130.871    12377.412
+444  F81+F+I+G4    6445.414     60  13010.828    13023.559    13278.140
+466  JC+I+G4       6526.631     57  13167.262    13178.701    13421.208
 Akaike Information Criterion:           GTR+F+I+R3
-Corrected Akaike Information Criterion: GTR+F+I+R3
-Bayesian Information Criterion:         GTR+F+I+G4
-Best-fit model: GTR+F+I+G4 chosen according to BIC
+Corrected Akaike Information Criterion: GTR+F+I+G4
+Bayesian Information Criterion:         TVM+F+I+G4
+Best-fit model: TVM+F+I+G4 chosen according to BIC
 
-All model information printed to C:\Users\asuss\.gemini\antigravity\scratch\portofolio-bioinfo\project2-nusantara-barcode\results\trees\iqtree_species.model.gz
-CPU time for ModelFinder: 47.047 seconds (0h:0m:47s)
-Wall-clock time for ModelFinder: 25.686 seconds (0h:0m:25s)
-Generating 1000 samples for ultrafast bootstrap (seed: 497380)...
+All model information printed to C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species.model.gz
+CPU time for ModelFinder: 41.719 seconds (0h:0m:41s)
+Wall-clock time for ModelFinder: 23.565 seconds (0h:0m:23s)
+Generating 1000 samples for ultrafast bootstrap (seed: 42)...
 
 NOTE: 1 MB RAM (0 GB) is required!
 Estimate model parameters (epsilon = 0.100)
 Thoroughly optimizing +I+G parameters from 10 start values...
-Init pinv, alpha: 0.000, 2.513 / Estimate: 0.000, 0.152 / LogL: -5936.351
-Init pinv, alpha: 0.069, 2.513 / Estimate: 0.082, 0.171 / LogL: -5936.040
-Init pinv, alpha: 0.138, 2.513 / Estimate: 0.196, 0.220 / LogL: -5936.097
-Init pinv, alpha: 0.206, 2.513 / Estimate: 0.603, 1.263 / LogL: -5890.116
-Init pinv, alpha: 0.275, 2.513 / Estimate: 0.603, 1.260 / LogL: -5890.144
-Init pinv, alpha: 0.344, 2.513 / Estimate: 0.603, 1.267 / LogL: -5890.091
-Init pinv, alpha: 0.413, 2.513 / Estimate: 0.603, 1.282 / LogL: -5890.060
-Init pinv, alpha: 0.482, 2.513 / Estimate: 0.603, 1.305 / LogL: -5890.042
-Init pinv, alpha: 0.551, 2.513 / Estimate: 0.603, 1.336 / LogL: -5890.093
-Init pinv, alpha: 0.619, 2.513 / Estimate: 0.603, 1.343 / LogL: -5890.122
-Optimal pinv,alpha: 0.603, 1.305 / LogL: -5890.042
+Init pinv, alpha: 0.000, 2.979 / Estimate: 0.000, 0.142 / LogL: -5957.136
+Init pinv, alpha: 0.070, 2.979 / Estimate: 0.083, 0.161 / LogL: -5957.634
+Init pinv, alpha: 0.139, 2.979 / Estimate: 0.194, 0.202 / LogL: -5958.970
+Init pinv, alpha: 0.209, 2.979 / Estimate: 0.618, 1.622 / LogL: -5910.997
+Init pinv, alpha: 0.279, 2.979 / Estimate: 0.618, 1.615 / LogL: -5911.012
+Init pinv, alpha: 0.349, 2.979 / Estimate: 0.618, 1.611 / LogL: -5911.033
+Init pinv, alpha: 0.418, 2.979 / Estimate: 0.618, 1.618 / LogL: -5911.015
+Init pinv, alpha: 0.488, 2.979 / Estimate: 0.618, 1.638 / LogL: -5910.971
+Init pinv, alpha: 0.558, 2.979 / Estimate: 0.618, 1.658 / LogL: -5910.999
+Init pinv, alpha: 0.627, 2.979 / Estimate: 0.618, 1.660 / LogL: -5910.989
+Optimal pinv,alpha: 0.618, 1.638 / LogL: -5910.971
 
-Parameters optimization took 1.532 sec
+Parameters optimization took 1.071 sec
 Wrote distance file to... 
 Computing ML distances based on estimated model parameters...
-Calculating distance matrix: done in 0.0061082 secs using 255.8% CPU
-Computing ML distances took 0.007177 sec (of wall-clock time) 0.015625 sec (of CPU time)
-Setting up auxiliary I and S matrices: done in 0.0003827 secs
-Computing RapidNJ tree took 0.000913 sec (of wall-clock time) 0.000000 sec (of CPU time)
-Log-likelihood of RapidNJ tree: -5896.587
+Calculating distance matrix: done in 0.0051019 secs
+Computing ML distances took 0.006949 sec (of wall-clock time) 0.000000 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.0005662 secs
+Computing RapidNJ tree took 0.001385 sec (of wall-clock time) 0.000000 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -5920.642
 --------------------------------------------------------------------
 |             INITIALIZING CANDIDATE TREE SET                      |
 --------------------------------------------------------------------
-Generating 98 parsimony trees... 0.435 second
-Computing log-likelihood of 98 initial trees ... 0.302 seconds
-Current best score: -5890.042
+Generating 98 parsimony trees... 0.543 second
+Computing log-likelihood of 98 initial trees ... 0.354 seconds
+Current best score: -5910.971
 
 Do NNI search on 20 best initial trees
 Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 1: -5889.559
-Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 2: -5886.700
-Estimate model parameters (epsilon = 0.100)
-UPDATE BEST LOG-LIKELIHOOD: -5886.617
-Iteration 10 / LogL: -5886.683 / Time: 0h:0m:28s
-Iteration 20 / LogL: -5892.516 / Time: 0h:0m:28s
+BETTER TREE FOUND at iteration 1: -5910.579
+Iteration 10 / LogL: -5914.669 / Time: 0h:0m:26s
+Iteration 20 / LogL: -5911.718 / Time: 0h:0m:27s
 Finish initializing candidate tree set (9)
-Current best tree score: -5886.617 / CPU time: 1.533
+Current best tree score: -5910.579 / CPU time: 2.433
 Number of iterations: 20
 --------------------------------------------------------------------
 |               OPTIMIZING CANDIDATE TREE SET                      |
 --------------------------------------------------------------------
-Iteration 30 / LogL: -5888.841 / Time: 0h:0m:29s (0h:0m:9s left)
-Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 38: -5886.446
-Iteration 40 / LogL: -5886.532 / Time: 0h:0m:30s (0h:0m:11s left)
-Estimate model parameters (epsilon = 0.100)
-BETTER TREE FOUND at iteration 48: -5884.515
-Iteration 50 / LogL: -5886.705 / Time: 0h:0m:31s (0h:0m:11s left)
-Log-likelihood cutoff on original alignment: -5917.679
-Iteration 60 / LogL: -5892.162 / Time: 0h:0m:32s (0h:0m:9s left)
-Iteration 70 / LogL: -5889.444 / Time: 0h:0m:32s (0h:0m:8s left)
-Iteration 80 / LogL: -5886.636 / Time: 0h:0m:33s (0h:0m:6s left)
-Iteration 90 / LogL: -5884.903 / Time: 0h:0m:34s (0h:0m:5s left)
-Iteration 100 / LogL: -5895.034 / Time: 0h:0m:34s (0h:0m:4s left)
-Log-likelihood cutoff on original alignment: -5917.679
-NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.980
-NOTE: UFBoot does not converge, continue at least 100 more iterations
-Iteration 110 / LogL: -5892.378 / Time: 0h:0m:35s (0h:0m:8s left)
-Iteration 120 / LogL: -5885.170 / Time: 0h:0m:36s (0h:0m:7s left)
-Iteration 130 / LogL: -5884.561 / Time: 0h:0m:37s (0h:0m:6s left)
-Iteration 140 / LogL: -5886.456 / Time: 0h:0m:37s (0h:0m:5s left)
-Iteration 150 / LogL: -5885.055 / Time: 0h:0m:38s (0h:0m:4s left)
-Log-likelihood cutoff on original alignment: -5917.679
-Iteration 160 / LogL: -5884.667 / Time: 0h:0m:39s (0h:0m:3s left)
-Iteration 170 / LogL: -5885.296 / Time: 0h:0m:40s (0h:0m:2s left)
-Iteration 180 / LogL: -5885.166 / Time: 0h:0m:41s (0h:0m:1s left)
-Iteration 190 / LogL: -5884.643 / Time: 0h:0m:41s (0h:0m:0s left)
-Iteration 200 / LogL: -5887.205 / Time: 0h:0m:42s (0h:0m:0s left)
-Log-likelihood cutoff on original alignment: -5917.679
-NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.997
-TREE SEARCH COMPLETED AFTER 200 ITERATIONS / Time: 0h:0m:42s
+UPDATE BEST LOG-LIKELIHOOD: -5910.578
+Iteration 30 / LogL: -5910.578 / Time: 0h:0m:27s (0h:0m:10s left)
+Iteration 40 / LogL: -5911.153 / Time: 0h:0m:28s (0h:0m:7s left)
+Iteration 50 / LogL: -5911.194 / Time: 0h:0m:29s (0h:0m:6s left)
+Log-likelihood cutoff on original alignment: -5938.511
+Iteration 60 / LogL: -5911.651 / Time: 0h:0m:30s (0h:0m:4s left)
+Iteration 70 / LogL: -5919.093 / Time: 0h:0m:31s (0h:0m:3s left)
+Iteration 80 / LogL: -5910.620 / Time: 0h:0m:32s (0h:0m:2s left)
+Iteration 90 / LogL: -5910.947 / Time: 0h:0m:32s (0h:0m:1s left)
+Iteration 100 / LogL: -5912.368 / Time: 0h:0m:33s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -5937.004
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.998
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:0m:33s
 
 --------------------------------------------------------------------
 |                    FINALIZING TREE SEARCH                        |
 --------------------------------------------------------------------
 Performs final model parameters optimization
 Estimate model parameters (epsilon = 0.010)
-1. Initial log-likelihood: -5884.515
-Optimal log-likelihood: -5884.513
-Rate parameters:  A-C: 1.94290  A-G: 18.84314  A-T: 4.60466  C-G: 0.81491  C-T: 26.03367  G-T: 1.00000
-Base frequencies:  A: 0.243  C: 0.283  G: 0.188  T: 0.286
-Proportion of invariable sites: 0.604
-Gamma shape alpha: 1.315
-Parameters optimization took 1 rounds (0.008 sec)
-BEST SCORE FOUND : -5884.513
+1. Initial log-likelihood: -5910.578
+Optimal log-likelihood: -5910.576
+Rate parameters:  A-C: 1.95345  A-G: 20.43799  A-T: 4.33288  C-G: 0.50883  C-T: 20.43799  G-T: 1.00000
+Base frequencies:  A: 0.244  C: 0.282  G: 0.187  T: 0.287
+Proportion of invariable sites: 0.618
+Gamma shape alpha: 1.623
+Parameters optimization took 1 rounds (0.006 sec)
+BEST SCORE FOUND : -5910.576
 Creating bootstrap support values...
-Split supports printed to NEXUS file C:\Users\asuss\.gemini\antigravity\scratch\portofolio-bioinfo\project2-nusantara-barcode\results\trees\iqtree_species.splits.nex
-Total tree length: 4.218
+Split supports printed to NEXUS file C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species.splits.nex
+Total tree length: 3.859
 
-Total number of iterations: 200
-CPU time used for tree search: 27.625 sec (0h:0m:27s)
-Wall-clock time used for tree search: 15.343 sec (0h:0m:15s)
-Total CPU time used: 78.047 sec (0h:1m:18s)
-Total wall-clock time used: 42.857 sec (0h:0m:42s)
+Total number of iterations: 102
+CPU time used for tree search: 15.016 sec (0h:0m:15s)
+Wall-clock time used for tree search: 8.993 sec (0h:0m:8s)
+Total CPU time used: 59.156 sec (0h:0m:59s)
+Total wall-clock time used: 33.945 sec (0h:0m:33s)
 
 Computing bootstrap consensus tree...
-Reading input file C:\Users\asuss\.gemini\antigravity\scratch\portofolio-bioinfo\project2-nusantara-barcode\results\trees\iqtree_species.splits.nex...
-29 taxa and 271 splits.
-Consensus tree written to C:\Users\asuss\.gemini\antigravity\scratch\portofolio-bioinfo\project2-nusantara-barcode\results\trees\iqtree_species.contree
-Reading input trees file C:\Users\asuss\.gemini\antigravity\scratch\portofolio-bioinfo\project2-nusantara-barcode\results\trees\iqtree_species.contree
-Log-likelihood of consensus tree: -5884.513
+Reading input file C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species.splits.nex...
+29 taxa and 240 splits.
+Consensus tree written to C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species.contree
+Reading input trees file C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species.contree
+Log-likelihood of consensus tree: -5911.147
 
 Analysis results written to: 
-  IQ-TREE report:                C:\Users\asuss\.gemini\antigravity\scratch\portofolio-bioinfo\project2-nusantara-barcode\results\trees\iqtree_species.iqtree
-  Maximum-likelihood tree:       C:\Users\asuss\.gemini\antigravity\scratch\portofolio-bioinfo\project2-nusantara-barcode\results\trees\iqtree_species.treefile
-  Likelihood distances:          C:\Users\asuss\.gemini\antigravity\scratch\portofolio-bioinfo\project2-nusantara-barcode\results\trees\iqtree_species.mldist
+  IQ-TREE report:                C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species.iqtree
+  Maximum-likelihood tree:       C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species.treefile
+  Likelihood distances:          C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species.mldist
 
 Ultrafast bootstrap approximation results written to:
-  Split support values:          C:\Users\asuss\.gemini\antigravity\scratch\portofolio-bioinfo\project2-nusantara-barcode\results\trees\iqtree_species.splits.nex
-  Consensus tree:                C:\Users\asuss\.gemini\antigravity\scratch\portofolio-bioinfo\project2-nusantara-barcode\results\trees\iqtree_species.contree
-  Screen log file:               C:\Users\asuss\.gemini\antigravity\scratch\portofolio-bioinfo\project2-nusantara-barcode\results\trees\iqtree_species.log
+  Split support values:          C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species.splits.nex
+  Consensus tree:                C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species.contree
+  Screen log file:               C:\Computational Biology and Bioinnformatics\project2-nusantara-barcode\results\trees\iqtree_species.log
 
-Date and Time: Sat Nov 21 22:09:55 2026
+Date and Time: Fri Dec 25 20:45:27 2026

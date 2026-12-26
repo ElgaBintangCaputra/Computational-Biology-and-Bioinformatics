@@ -1,14 +1,14 @@
 """
 app.py
 ======
-Dashboard interaktif Streamlit untuk Project 2: NusantaraBarcode.
+Dashboard interaktif Streamlit untuk Project 2: IchthyoCode.
 Menampilkan:
   1. Eksplorasi Dataset Sekuens COI Ikan Konsumsi Nusantara
-  2. Analisis Barcode Gap & Jarak Genetik K2P
-  3. Pohon Filogenetik (Maximum-Likelihood IQ-TREE 2 & Neighbor-Joining)
+  2. Analisis Barcode Gap & Jarak Genetik K2P (Sebelum vs Sesudah Audit)
+  3. Pohon Filogenetik (Maximum-Likelihood IQ-TREE 2 Medoid Bersih & Neighbor-Joining)
   4. Peta Sebaran Sampel Geografis
-  5. Identifikasi Spesies Bebas-Alignment (6-mer + ML & Studi Ablasi Audit GenBank)
-  6. Genetika Populasi, Verifikasi ORF Mitokondria, & Audit Presisi GenBank
+  5. Identifikasi Spesies Bebas-Alignment (6-mer + ML, Ablasi Audit & Open-Set Unknown Rejection)
+  6. Genetika Populasi, Verifikasi ORF Mitokondria, & Audit Presisi Median GenBank
 """
 
 from importlib import import_module
@@ -163,6 +163,14 @@ with tab5:
             )
         else:
             res = ml_mod.identifikasi_sekuens(cleaned, bundle)
+            status = res.get("status", "IDENTIFIED")
+            reason = res.get("decision_reason", "")
+            if status == "UNKNOWN_OR_OUT_OF_REFERENCE":
+                st.error(f"🚫 **{status}** — {reason}")
+            elif status == "AMBIGUOUS_THUNNUS_COMPLEX":
+                st.warning(f"⚠️ **{status}** — {reason}")
+            else:
+                st.success(f"✅ **{status}** — {reason}")
             col_a, col_b = st.columns(2)
             with col_a:
                 st.markdown("**Prediksi Random Forest (6-mer):**")
@@ -181,7 +189,11 @@ with tab6:
     with c2:
         st.image(str(FIG_DIR / "03b_diversity_codon_stats.png"), use_container_width=True)
 
-    st.subheader("Audit Presisi Anomali & Mislabel GenBank")
+    st.subheader("Audit Presisi Anomali & Mislabel GenBank (Median-Robust)")
     st.dataframe(gb_audit, use_container_width=True, hide_index=True)
+    impact_path = TABLE_DIR / "03b_audit_impact_summary.csv"
+    if impact_path.exists():
+        st.subheader("Dampak Pembersihan Audit (Sebelum vs Sesudah)")
+        st.dataframe(pd.read_csv(impact_path), use_container_width=True, hide_index=True)
     st.subheader("Statistik Genetika Populasi per Spesies (π, Hd, Tajima's D)")
     st.dataframe(pop_gen, use_container_width=True, hide_index=True)

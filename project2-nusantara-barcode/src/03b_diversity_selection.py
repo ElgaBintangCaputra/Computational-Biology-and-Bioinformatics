@@ -1,20 +1,24 @@
 """
 03b_diversity_selection.py
 ==========================
-Langkah 3b (Pendalaman Genetika Populasi, Verifikasi ORF Mitokondria, & Audit Presisi GenBank):
-1. Menghitung statistik genetika populasi klasik per spesies ikan:
-   - Jumlah haplotipe (h) & Keragaman haplotipe (Hd)
-   - Keragaman nukleotida (pi) & Situs polimorfik (S)
-   - Tajima's D (uji netralitas evolusi / ekspansi populasi)
+Langkah 3b (Audit Presisi Asimetris GenBank Berbasis Median, Genetika Populasi, & Verifikasi ORF):
+1. Audit otomatis kesalahan label (Median-Robust Asymmetric Precision GenBank Audit):
+   - Menggunakan **median** jarak intraspesifik (tahan terhadap outlier minoritas) sehingga
+     inti klaster bersih dari spesies yang terkontaminasi (mis. 5 sekuens asli E. malabaricus)
+     TIDAK ikut tertuduh hanya karena 2–3 spesimen salah label menaikkan rata-rata aritmetika!
+   - Tidak menuduh klaster referensi spesies lain yang bersih (median_intra <= 0.02) ketika
+     didekati spesimen salah label dari genus/famili lain.
+   - Memisahkan tegas 3 kategori tindakan:
+     a) `Exclude_From_Reference`: salah label lintas-famili atau outlier >5% K2P yang lebih
+        dekat ke spesies lain dibanding klaster nominalnya sendiri.
+     b) `Require_Nuclear_Marker`: introgresi / divergensi dangkal kongenerik (<2% K2P,
+        mis. Thunnus albacares vs Thunnus obesus).
+     c) `Review_Taxonomy`: divergensi intraspesifik >5% K2P tetapi masih jauh lebih dekat
+        ke spesiesnya sendiri dibanding spesies lain (kompleks kriptik/filogeografi).
 2. Verifikasi Open Reading Frame (ORF) Kode Genetik Mitokondria Vertebrata (Translasi Tabel 2 NCBI)
-   & Analisis variasi per posisi kodon (Posisi 1, 2, vs 3) serta Sliding Window pi(x)
-   di sepanjang 636 bp pada SELURUH 229 sekuens COI (tanpa bias sub-sampling!).
-3. Audit otomatis kesalahan label (Asymmetric Precision Misannotation Detector) pada catatan GenBank:
-   - Membedakan spesimen outlier yang benar-benar salah label (mis. PQ813541.1) dari
-     klaster referensi bersih yang menjadi tetangganya (sehingga referensi bersih tidak ikut tertuduh!).
-   - Membedakan introgresi mitokondria kongenerik (Thunnus albacares vs T. obesus) dari
-     divergensi kriptik dalam genus dan kontaminasi lintas-famili.
-4. Uji Monofili pada pohon Maximum-Likelihood IQ-TREE 2 (`iqtree_full.treefile`).
+   & analisis variasi per posisi kodon (Posisi 1, 2, vs 3) serta Sliding Window pi(x) penuh.
+3. Statistik genetika populasi (h, Hd, S, pi, Tajima's D) dan Barcode Gap
+   **Sebelum vs Sesudah Pembersihan Audit** (`03b_audit_impact_summary.csv`).
 """
 
 import math
@@ -104,7 +108,6 @@ def verifikasi_orf_mitokondria(seqs: list[str], table_id: int = 2) -> tuple[int,
             if trim_len < 3:
                 continue
             aa = str(Seq(clean[:trim_len]).translate(table=table_id))
-            # Hitung stop codon internal (kecuali kodon terakhir)
             total_stops += aa[:-1].count("*")
         stop_counts[frame] = total_stops
     best_frame = min(stop_counts, key=stop_counts.get)
@@ -141,10 +144,7 @@ def analisis_posisi_kodon(seqs: list[str]) -> pd.DataFrame:
 
 
 def hitung_sliding_window_pi_penuh(seqs: list[str], win: int = 45, step: int = 15) -> tuple[list[float], list[float]]:
-    """
-    Menghitung keragaman nukleotida per situs pi(x) dengan koreksi ukuran sampel n/(n-1)
-    pada SELURUH sekuens (tanpa pemotongan 80 sekuens pertama).
-    """
+    """Menghitung keragaman nukleotida per situs pi(x) dengan koreksi n/(n-1) pada seluruh sekuens."""
     L = len(seqs[0])
     site_pi = np.zeros(L, dtype=float)
     for c in range(L):
@@ -166,14 +166,11 @@ def hitung_sliding_window_pi_penuh(seqs: list[str], win: int = 45, step: int = 1
 
 def audit_misannotation(dist_csv: Path, threshold: float = 0.05) -> pd.DataFrame:
     """
-    Deteksi otomatis asimetris (Precision GenBank Audit):
-    - Tidak menuduh klaster referensi yang bersih (mean_intra <= 0.02) ketika ada 1 spesimen
-      outlier dari spesies/famili lain yang salah label dan identik dengannya.
-    - Membedakan:
-      1) Suspek Kuat Mislabel Spesimen (Identik Spesies Lain) -> Exclude_From_Reference
-      2) Outlier Lintas-Famili / Suspek Mislabel -> Exclude_From_Reference
-      3) Introgresi / Divergensi Dangkal Kongenerik (Thunnus) -> Require_Nuclear_Marker
-      4) Divergensi Intraspesifik Tinggi (Kriptik / Kompleks Spesies) -> Review_Taxonomy
+    Deteksi otomatis asimetris berbasis MEDIAN (Median-Robust Precision GenBank Audit):
+    - Memakai median jarak ke sesama spesies (`median_intra`) agar klaster inti yang bersih
+      tidak terdistorsi oleh minoritas spesimen salah label di dalam spesies yang sama.
+    - Tidak menuduh klaster referensi spesies lain yang bersih (`median_intra <= 0.02`) ketika
+      ada spesimen outlier dari genus/famili lain yang mendekatinya.
     """
     df = pd.read_csv(dist_csv, index_col=0)
     ids = df.index.tolist()
@@ -181,17 +178,21 @@ def audit_misannotation(dist_csv: Path, threshold: float = 0.05) -> pd.DataFrame
     genus = [s.split(" ")[0] for s in sp]
     fam = [i.split("|")[2] for i in ids]
 
-    # Langkah 1: Hitung mean_intra masing-masing sekuens terlebih dahulu
+    median_intra_all = np.zeros(len(ids), dtype=float)
     mean_intra_all = np.zeros(len(ids), dtype=float)
     for idx in range(len(ids)):
         same_idx = [j for j, s in enumerate(sp) if s == sp[idx] and j != idx]
-        mean_intra_all[idx] = float(df.iloc[idx, same_idx].mean()) if same_idx else 0.0
+        if same_idx:
+            vals = df.iloc[idx, same_idx].values.astype(float)
+            median_intra_all[idx] = float(np.median(vals))
+            mean_intra_all[idx] = float(np.mean(vals))
 
     flagged = []
     for idx, seq_id in enumerate(ids):
         own_sp = sp[idx]
         own_gen = genus[idx]
         own_fam = fam[idx]
+        med_intra = median_intra_all[idx]
         mean_intra = mean_intra_all[idx]
 
         other_idx = [j for j, s in enumerate(sp) if s != own_sp]
@@ -200,36 +201,40 @@ def audit_misannotation(dist_csv: Path, threshold: float = 0.05) -> pd.DataFrame
         other_sp = sp[nearest_other_pos]
         other_gen = genus[nearest_other_pos]
         other_fam = fam[nearest_other_pos]
-        other_mean_intra = mean_intra_all[nearest_other_pos]
+        other_med_intra = median_intra_all[nearest_other_pos]
 
-        if mean_intra <= threshold and min_inter >= mean_intra:
+        # Normal: kompak di spesies sendiri dan lebih dekat ke spesies sendiri daripada ke spesies lain
+        if med_intra <= threshold and min_inter >= max(0.02, med_intra):
             continue
 
-        # Cek Asimetri: Jika sekuens ini sangat kompak di spesiesnya sendiri (mean_intra <= 0.02),
-        # berbeda genus dengan tetangga terdekat, dan tetangga terdekat itu sendiri adalah outlier
-        # parah di spesies asalnya (other_mean_intra > threshold), maka sekuens ini adalah
-        # REFERENSI BERSIH yang hanya didekati oleh spesimen salah label! Jangan tuduh sekuens ini.
-        if mean_intra <= 0.02 and own_gen != other_gen and other_mean_intra > threshold:
+        # Cek Asimetri: Referensi bersih yang hanya didekati spesimen salah label lintas-genus
+        if med_intra <= 0.02 and own_gen != other_gen and other_med_intra > threshold:
             continue
 
-        if min_inter < 0.02 and mean_intra > threshold:
+        if min_inter < 0.02 and med_intra > threshold:
             status = "Suspek Kuat Mislabel Spesimen (Identik Spesies Lain)"
             action = "Exclude_From_Reference"
-        elif mean_intra > threshold and own_fam != other_fam:
+        elif med_intra > threshold and own_fam != other_fam:
             status = "Outlier Lintas-Famili / Suspek Mislabel"
+            action = "Exclude_From_Reference"
+        elif med_intra > threshold and min_inter < med_intra:
+            status = "Outlier Kongenerik / Suspek Misidentifikasi dalam Genus (>5% K2P)"
             action = "Exclude_From_Reference"
         elif min_inter < 0.02 and own_gen == other_gen:
             status = f"Introgresi / Divergensi Dangkal Kongenerik ({own_gen})"
             action = "Require_Nuclear_Marker"
-        else:
-            status = "Divergensi Intraspesifik Tinggi (Kriptik / Kompleks Spesies)"
+        elif med_intra > threshold:
+            status = "Divergensi Intraspesifik Tinggi (Kompleks Kriptik / Filogeografi)"
             action = "Review_Taxonomy"
+        else:
+            continue
 
         flagged.append({
             "seq_id": seq_id,
             "accession": seq_id.split("|")[0],
             "nominal_species": own_sp,
             "nominal_family": own_fam,
+            "median_dist_to_own_species": round(med_intra, 4),
             "mean_dist_to_own_species": round(mean_intra, 4),
             "nearest_other_seq": ids[nearest_other_pos],
             "nearest_other_species": other_sp,
@@ -240,11 +245,74 @@ def audit_misannotation(dist_csv: Path, threshold: float = 0.05) -> pd.DataFrame
     return pd.DataFrame(flagged)
 
 
-def cek_monofili_pohon(treefile: Path) -> pd.DataFrame:
-    """Uji apakah tiap spesies membentuk klad monofiletik di pohon IQ-TREE 2."""
+def hitung_barcode_gap_dari_matriks(dist_df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
+    """Hitung Barcode Gap per spesies dan metrik ringkasan dari matriks jarak K2P."""
+    ids = dist_df.index.tolist()
+    mat = dist_df.values.astype(float)
+    species_list = [rid.split("|")[1].replace("_", " ") for rid in ids]
+    family_list = [rid.split("|")[2] for rid in ids]
+    sp_arr = np.array(species_list)
+    fam_map = dict(zip(species_list, family_list))
+
+    intra_vals, inter_vals = [], []
+    n = len(ids)
+    for i in range(n):
+        for j in range(i + 1, n):
+            if species_list[i] == species_list[j]:
+                intra_vals.append(mat[i, j])
+            else:
+                inter_vals.append(mat[i, j])
+
+    gap_rows = []
+    for sp in sorted(set(species_list)):
+        idx_sp = np.where(sp_arr == sp)[0]
+        idx_other = np.where(sp_arr != sp)[0]
+        sub_intra = mat[np.ix_(idx_sp, idx_sp)]
+        iu = np.triu_indices(len(idx_sp), k=1)
+        intra_dists = sub_intra[iu]
+        max_intra = float(np.max(intra_dists)) if len(intra_dists) > 0 else 0.0
+        mean_intra = float(np.mean(intra_dists)) if len(intra_dists) > 0 else 0.0
+
+        sub_inter = mat[np.ix_(idx_sp, idx_other)]
+        min_inter = float(np.min(sub_inter))
+        min_pos = np.unravel_index(np.argmin(sub_inter), sub_inter.shape)
+        nn_species = species_list[idx_other[min_pos[1]]]
+        gap = min_inter - max_intra
+        gap_rows.append({
+            "species": sp,
+            "family": fam_map[sp],
+            "n_seq": len(idx_sp),
+            "mean_intra_k2p": round(mean_intra, 4),
+            "max_intra_k2p": round(max_intra, 4),
+            "min_inter_k2p": round(min_inter, 4),
+            "nearest_neighbor": nn_species,
+            "barcode_gap": round(gap, 4),
+            "has_gap": gap > 0,
+        })
+
+    gap_df = pd.DataFrame(gap_rows).sort_values("barcode_gap", ascending=False)
+    stats = {
+        "n_seq": n,
+        "n_species": len(gap_df),
+        "mean_intra": round(float(np.mean(intra_vals)), 4),
+        "max_intra": round(float(np.max(intra_vals)), 4),
+        "mean_inter": round(float(np.mean(inter_vals)), 4),
+        "min_inter": round(float(np.min(inter_vals)), 4),
+        "ratio_inter_intra": round(float(np.mean(inter_vals)) / max(1e-9, float(np.mean(intra_vals))), 1),
+        "n_positive_gap": int(gap_df["has_gap"].sum()),
+    }
+    return gap_df, stats
+
+
+def cek_monofili_pohon(treefile: Path, exclude_accs: set[str] | None = None) -> pd.DataFrame:
+    """Uji apakah tiap spesies membentuk klad monofiletik di pohon IQ-TREE 2 (mentah & opsional pasca-audit)."""
     if not treefile.exists():
         return pd.DataFrame()
     tree = Phylo.read(treefile, "newick")
+    if exclude_accs:
+        for tip in list(tree.get_terminals()):
+            if tip.name.split("|")[0] in exclude_accs:
+                tree.prune(tip)
     tips = tree.get_terminals()
     by_sp = {}
     for t in tips:
@@ -269,53 +337,97 @@ def main():
     cfg = load_config()
     paths = get_paths(cfg)
     logger = setup_logger(paths["log_file"])
-    logger.info("== Langkah 3b: Genetika Populasi, Verifikasi ORF, Audit Presisi GenBank & Monofili ==")
+    logger.info("== Langkah 3b: Audit Presisi Median GenBank, Genetika Populasi, & Verifikasi ORF ==")
 
     aln = AlignIO.read(paths["processed_dir"] / "coi_aligned_trimmed.fasta", "fasta")
     seqs = [str(r.seq).upper() for r in aln]
     ids = [r.id for r in aln]
-    by_sp = {}
-    for rid, s in zip(ids, seqs):
-        sp = rid.split("|")[1].replace("_", " ")
-        by_sp.setdefault(sp, []).append(s)
+    dist_csv = paths["tables_dir"] / "03_k2p_distance_matrix.csv"
+    dist_df = pd.read_csv(dist_csv, index_col=0)
 
-    pop_df = pd.DataFrame([
-        {"species": sp, "n": len(ss), **statistik_populasi(ss)} for sp, ss in sorted(by_sp.items())
-    ])
-    pop_df.to_csv(paths["tables_dir"] / "03b_population_genetics.csv", index=False)
-    logger.info(
-        f"  Rata-rata pi antar-individu per spesies: {pop_df['pi'].mean():.5f} | Rata-rata Hd: {pop_df['Hd'].mean():.3f}"
-    )
-
-    codon_df = analisis_posisi_kodon(seqs)
-    codon_df.to_csv(paths["tables_dir"] / "03b_codon_position_stats.csv", index=False)
-    logger.info("  Statistik Posisi Kodon & Verifikasi ORF Mitokondria:\n" + codon_df.to_string(index=False))
-
-    audit_df = audit_misannotation(paths["tables_dir"] / "03_k2p_distance_matrix.csv")
+    # 1. Audit Presisi GenBank Berbasis Median
+    audit_df = audit_misannotation(dist_csv)
     audit_df.to_csv(paths["tables_dir"] / "03b_genbank_audit.csv", index=False)
-    n_excl = int((audit_df["action_recommended"] == "Exclude_From_Reference").sum()) if not audit_df.empty else 0
+    excl_accs = (
+        set(audit_df.loc[audit_df["action_recommended"] == "Exclude_From_Reference", "accession"])
+        if not audit_df.empty
+        else set()
+    )
     logger.info(
-        f"  Audit Presisi GenBank: {len(audit_df)} sekuens anomali terdeteksi "
-        f"({n_excl} spesimen salah label/outlier lintas-famili direkomendasikan Exclude_From_Reference)."
+        f"  Audit Presisi GenBank (Median-Robust): {len(audit_df)} entri ditandai "
+        f"({len(excl_accs)} spesimen direkomendasikan Exclude_From_Reference: {sorted(excl_accs)})."
     )
     if not audit_df.empty:
         logger.info("\n" + audit_df.to_string(index=False))
 
-    mono_df = cek_monofili_pohon(PROJECT_DIR / "results" / "trees" / "iqtree_full.treefile")
-    if not mono_df.empty:
-        mono_df.to_csv(paths["tables_dir"] / "03b_monophyly_check.csv", index=False)
-        n_mono = int(mono_df["monophyletic"].sum())
-        logger.info(f"  Uji Monofili Pohon IQ-TREE: {n_mono}/{len(mono_df)} spesies membentuk klad monofiletik murni.")
+    # 2. Statistik Genetika Populasi (Mentah & Pasca-Audit)
+    by_sp_raw, by_sp_clean = {}, {}
+    for rid, s in zip(ids, seqs):
+        acc = rid.split("|")[0]
+        sp = rid.split("|")[1].replace("_", " ")
+        by_sp_raw.setdefault(sp, []).append(s)
+        if acc not in excl_accs:
+            by_sp_clean.setdefault(sp, []).append(s)
 
-    # Sliding window keragaman nukleotida sepanjang 636 bp COI pada SELURUH 229 sekuens
-    win_centers, win_pi = hitung_sliding_window_pi_penuh(seqs, win=45, step=15)
+    pop_raw = pd.DataFrame([
+        {"species": sp, "n": len(ss), **statistik_populasi(ss)} for sp, ss in sorted(by_sp_raw.items())
+    ])
+    pop_clean = pd.DataFrame([
+        {"species": sp, "n": len(ss), **statistik_populasi(ss)} for sp, ss in sorted(by_sp_clean.items())
+    ])
+    pop_raw.to_csv(paths["tables_dir"] / "03b_population_genetics.csv", index=False)
+    pop_clean.to_csv(paths["tables_dir"] / "03b_population_genetics_post_audit.csv", index=False)
+    logger.info(
+        f"  Rata-rata pi per spesies: Raw={pop_raw['pi'].mean():.5f} -> Post-Audit={pop_clean['pi'].mean():.5f} | "
+        f"Rata-rata Hd: Raw={pop_raw['Hd'].mean():.3f} -> Post-Audit={pop_clean['Hd'].mean():.3f}"
+    )
 
-    # Plot 2 panel: (Kiri) Sliding Window Variabilitas COI (n=229), (Kanan) Posisi Kodon 1 vs 2 vs 3
+    # 3. Barcode Gap Before vs After Cleaning
+    gap_raw, stats_raw = hitung_barcode_gap_dari_matriks(dist_df)
+    clean_ids = [i for i in dist_df.index if i.split("|")[0] not in excl_accs]
+    gap_clean, stats_clean = hitung_barcode_gap_dari_matriks(dist_df.loc[clean_ids, clean_ids])
+    gap_clean.to_csv(paths["tables_dir"] / "03b_barcode_gap_post_audit.csv", index=False)
+
+    em_pi_raw = float(pop_raw.loc[pop_raw["species"] == "Epinephelus malabaricus", "pi"].iloc[0])
+    em_pi_clean = float(pop_clean.loc[pop_clean["species"] == "Epinephelus malabaricus", "pi"].iloc[0])
+    em_gap_raw = float(gap_raw.loc[gap_raw["species"] == "Epinephelus malabaricus", "barcode_gap"].iloc[0])
+    em_gap_clean = float(gap_clean.loc[gap_clean["species"] == "Epinephelus malabaricus", "barcode_gap"].iloc[0])
+    la_gap_raw = float(gap_raw.loc[gap_raw["species"] == "Lutjanus argentimaculatus", "barcode_gap"].iloc[0])
+    la_gap_clean = float(gap_clean.loc[gap_clean["species"] == "Lutjanus argentimaculatus", "barcode_gap"].iloc[0])
+
+    impact_df = pd.DataFrame([
+        {"Metrik": "Jumlah Sekuens", "Sebelum_Audit_Raw": stats_raw["n_seq"], "Sesudah_Audit_Clean": stats_clean["n_seq"]},
+        {"Metrik": "Rata-rata Jarak Intraspesifik K2P", "Sebelum_Audit_Raw": stats_raw["mean_intra"], "Sesudah_Audit_Clean": stats_clean["mean_intra"]},
+        {"Metrik": "Maksimum Jarak Intraspesifik K2P", "Sebelum_Audit_Raw": stats_raw["max_intra"], "Sesudah_Audit_Clean": stats_clean["max_intra"]},
+        {"Metrik": "Rata-rata Jarak Interspesifik K2P", "Sebelum_Audit_Raw": stats_raw["mean_inter"], "Sesudah_Audit_Clean": stats_clean["mean_inter"]},
+        {"Metrik": "Rasio Inter/Intra K2P (x)", "Sebelum_Audit_Raw": stats_raw["ratio_inter_intra"], "Sesudah_Audit_Clean": stats_clean["ratio_inter_intra"]},
+        {"Metrik": "Spesies dengan Barcode Gap > 0", "Sebelum_Audit_Raw": f"{stats_raw['n_positive_gap']}/29", "Sesudah_Audit_Clean": f"{stats_clean['n_positive_gap']}/29"},
+        {"Metrik": "Rata-rata Keragaman Nukleotida (pi)", "Sebelum_Audit_Raw": round(float(pop_raw["pi"].mean()), 5), "Sesudah_Audit_Clean": round(float(pop_clean["pi"].mean()), 5)},
+        {"Metrik": "E. malabaricus pi (distorsi mislabel)", "Sebelum_Audit_Raw": em_pi_raw, "Sesudah_Audit_Clean": em_pi_clean},
+        {"Metrik": "E. malabaricus Barcode Gap (K2P)", "Sebelum_Audit_Raw": em_gap_raw, "Sesudah_Audit_Clean": em_gap_clean},
+        {"Metrik": "L. argentimaculatus Barcode Gap (K2P)", "Sebelum_Audit_Raw": la_gap_raw, "Sesudah_Audit_Clean": la_gap_clean},
+    ])
+    impact_df.to_csv(paths["tables_dir"] / "03b_audit_impact_summary.csv", index=False)
+    logger.info("  Dampak Audit GenBank (Before vs After):\n" + impact_df.to_string(index=False))
+
+    # 4. Statistik Posisi Kodon & Verifikasi ORF Mitokondria (Table 2)
+    codon_df = analisis_posisi_kodon(seqs)
+    codon_df.to_csv(paths["tables_dir"] / "03b_codon_position_stats.csv", index=False)
+    logger.info("  Statistik Posisi Kodon & Verifikasi ORF Mitokondria:\n" + codon_df.to_string(index=False))
+
+    # 5. Sliding window keragaman nukleotida sepanjang 636 bp COI pada seluruh sekuens bersih
+    clean_seqs = [s for rid, s in zip(ids, seqs) if rid.split("|")[0] not in excl_accs]
+    win_centers, win_pi = hitung_sliding_window_pi_penuh(clean_seqs, win=45, step=15)
+
+    # Plot 2 panel: (Kiri) Sliding Window Variabilitas COI, (Kanan) Posisi Kodon 1 vs 2 vs 3
     sns.set_theme(style="whitegrid")
     fig, axes = plt.subplots(1, 2, figsize=(13, 4.8))
     axes[0].plot(win_centers, win_pi, lw=2.3, color="#1f77b4")
     axes[0].fill_between(win_centers, win_pi, alpha=0.2, color="#1f77b4")
-    axes[0].set_title(f"Profil Sliding-Window Keragaman Nukleotida COI (636 bp, n={len(seqs)})", fontweight="bold")
+    axes[0].set_title(
+        f"Profil Sliding-Window Keragaman Nukleotida COI (636 bp, n={len(clean_seqs)} bersih)",
+        fontweight="bold",
+    )
     axes[0].set_xlabel("Posisi Nukleotida (bp)")
     axes[0].set_ylabel("Keragaman Nukleotida (π per Situs)")
 

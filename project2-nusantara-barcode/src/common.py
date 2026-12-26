@@ -1,5 +1,5 @@
 """
-common.py — Pembantu pembaca config.yaml, path folder, dan logging untuk NusantaraBarcode.
+common.py — Pembantu pembaca config.yaml, path folder, dan logging untuk IchthyoCode.
 """
 
 import logging
@@ -27,7 +27,7 @@ def get_paths(cfg: dict) -> dict[str, Path]:
 
 
 def setup_logger(log_file: Path) -> logging.Logger:
-    logger = logging.getLogger("NusantaraBarcode")
+    logger = logging.getLogger("IchthyoCode")
     if logger.handlers:
         return logger
     logger.setLevel(logging.INFO)

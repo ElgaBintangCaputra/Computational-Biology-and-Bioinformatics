@@ -1,0 +1,11 @@
+Metrik,Sebelum_Audit_Raw,Sesudah_Audit_Clean
+Jumlah Sekuens,229,226
+Rata-rata Jarak Intraspesifik K2P,0.0086,0.0046
+Maksimum Jarak Intraspesifik K2P,0.2304,0.0607
+Rata-rata Jarak Interspesifik K2P,0.1998,0.2
+Rasio Inter/Intra K2P (x),23.1,43.3
+Spesies dengan Barcode Gap > 0,25/29,27/29
+Rata-rata Keragaman Nukleotida (pi),0.00802,0.00455
+E. malabaricus pi (distorsi mislabel),0.10199,0.00126
+E. malabaricus Barcode Gap (K2P),-0.2304,0.0312
+L. argentimaculatus Barcode Gap (K2P),-0.0032,0.1071

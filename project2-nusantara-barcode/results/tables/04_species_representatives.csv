@@ -1,0 +1,30 @@
+species,family,accession,country,length,median_intra_k2p
+Auxis thazard,Scombridae,OQ346145.1,Indonesia,655,0.0
+Cephalopholis miniata,Epinephelidae,GU674361.1,Indonesia,652,0.0
+Cromileptes altivelis,Epinephelidae,GU673954.1,Indonesia,652,0.0
+Epinephelus areolatus,Epinephelidae,OM273116.1,Indonesia,639,0.0306351582336314
+Epinephelus bleekeri,Epinephelidae,MN708865.1,Viet Nam,682,0.0031847241427399
+Epinephelus coioides,Epinephelidae,PZ794527.1,Indonesia,705,0.0
+Epinephelus fuscoguttatus,Epinephelidae,OM273128.1,Indonesia,639,0.0095240974853472
+Epinephelus lanceolatus,Epinephelidae,HQ174836.1,China,1551,0.0015748044514481
+Epinephelus malabaricus,Epinephelidae,JN313043.1,Indonesia,652,0.00078709222471965
+Euthynnus affinis,Scombridae,OQ346133.1,Indonesia,655,0.0015748044514481
+Katsuwonus pelamis,Scombridae,PX397325.1,Indonesia,645,0.0
+Lutjanus argentimaculatus,Lutjanidae,MN243479.1,Indonesia,680,0.0015748044514481
+Lutjanus bohar,Lutjanidae,PX738101.1,Indonesia,655,0.0017145320130646
+Lutjanus erythropterus,Lutjanidae,PQ812447.1,Indonesia,655,0.0
+Lutjanus fulvus,Lutjanidae,GU674290.1,Indonesia,632,0.0031746138393293
+Lutjanus gibbus,Lutjanidae,GU674071.1,Indonesia,652,0.0
+Lutjanus johnii,Lutjanidae,PX736192.1,Indonesia,655,0.0
+Lutjanus malabaricus,Lutjanidae,OR758627.1,Indonesia,665,0.0015748044514481
+Lutjanus russellii,Lutjanidae,MN869949.1,Indonesia,652,0.00078740222572405
+Lutjanus sebae,Lutjanidae,PQ804623.1,Indonesia,654,0.0
+Lutjanus vitta,Lutjanidae,PQ812611.1,Indonesia,655,0.0015748044514481
+Plectropomus leopardus,Epinephelidae,PQ656567.1,Indonesia,684,0.0
+Plectropomus maculatus,Epinephelidae,JN313062.1,Indonesia,652,0.0
+Pristipomoides multidens,Lutjanidae,OR633679.1,Indonesia,665,0.0047318768949485
+Rastrelliger kanagurta,Scombridae,PP354721.1,China,655,0.0063291984359617
+Scomberomorus commerson,Scombridae,PP354787.1,China,655,0.0095240974853472
+Thunnus alalunga,Scombridae,PX802357.1,Turkey,693,0.0
+Thunnus albacares,Scombridae,PX363004.1,Indonesia,655,0.0015741844494393
+Thunnus obesus,Scombridae,PX363011.1,Indonesia,655,0.0
