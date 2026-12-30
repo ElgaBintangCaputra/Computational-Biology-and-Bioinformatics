@@ -1,0 +1,7 @@
+drug,display,drug_class,raw_total_records,n_binary_rs,n_resistant,n_susceptible,n_intermediate,n_not_determined,n_other_nonbinary,pct_resistant_all,n_clinical,pct_resistant_clinical,n_environmental,pct_resistant_environmental,n_bioprojects,n_countries,n_clustered_isolates,n_unique_snp_clusters
+ampicillin,Ampicillin,Beta-lactam (Penicillin),9799,8194,4006,4188,18,1587,0,48.89,3753,59.95,4441,39.54,56,26,3545,1789
+ceftriaxone,Ceftriaxone,Beta-lactam (3rd-gen Cephalosporin / ESBL),7265,7229,1660,5569,11,25,0,22.96,3283,34.39,3946,13.46,48,20,3196,1610
+ciprofloxacin,Ciprofloxacin,Fluoroquinolone,9059,8119,1619,6500,162,761,17,19.94,3672,34.42,4447,7.98,64,30,3506,1773
+gentamicin,Gentamicin,Aminoglycoside,9989,7790,1304,6486,112,2087,0,16.74,3422,15.84,4368,17.45,64,31,3391,1730
+trimethoprim-sulfamethoxazole,TMP-SMX,Folate Pathway Inhibitor,9130,7566,1569,5997,1,1563,0,20.74,3604,35.02,3962,7.75,52,24,3323,1661
+tetracycline,Tetracycline,Tetracycline,8925,7429,3251,4178,47,1449,0,43.76,3033,36.33,4396,48.89,49,18,3193,1640

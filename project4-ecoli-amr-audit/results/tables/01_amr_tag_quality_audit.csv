@@ -1,0 +1,7 @@
+genotype_tag,call_count,pct_of_calls,policy
+COMPLETE,56720,75.993,RETAINED (functional)
+POINT,15397,20.629,RETAINED (functional)
+PARTIAL_END_OF_CONTIG,1476,1.978,EXCLUDED (partial/defective)
+PARTIAL,707,0.947,EXCLUDED (partial/defective)
+MISTRANSLATION,295,0.395,EXCLUDED (partial/defective)
+HMM,43,0.058,RETAINED (functional)

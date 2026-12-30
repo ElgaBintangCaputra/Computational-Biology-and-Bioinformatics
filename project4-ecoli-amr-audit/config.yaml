@@ -1,0 +1,114 @@
+# ColiAudit Configuration — Single Source of Truth
+# Real-data audit of Escherichia coli (taxid=562) AMR genotypes vs laboratory AST
+
+project:
+  name: "ColiAudit"
+  subtitle: "Auditing Data Quality, Co-Carriage Shortcuts, and Cross-Domain Generalization in E. coli AMR Prediction"
+  ncbi_release_id: "PDG000000004.6556"
+  raw_cohort_file: "data/raw/ecoli_ast_PDG000000004.6556.tsv.gz"
+  manifest_file: "data/raw/manifest_PDG000000004.6556.json"
+  clean_cohort_file: "data/processed/ecoli_ast_clean.tsv.gz"
+
+qc:
+  # Functional AMR genotype tags retained in primary modeling
+  functional_tags:
+    - "COMPLETE"
+    - "POINT"
+    - "HMM"
+  # Defective or truncated tags audited & excluded from primary functional matrix
+  excluded_tags:
+    - "MISTRANSLATION"
+    - "PARTIAL"
+    - "PARTIAL_END_OF_CONTIG"
+    - "INTERNAL_STOP"
+  # Minimum genome length (bp) and maximum contigs for QC reporting
+  ecoli_min_length_bp: 4200000
+  ecoli_max_length_bp: 6500000
+  ecoli_max_contigs: 1000
+
+target_drugs:
+  - name: "ampicillin"
+    display: "Ampicillin"
+    drug_class: "Beta-lactam (Penicillin)"
+    mechanistic_patterns:
+      - "^bla(?!EC($|[-_]))"
+      - "^ampC_"
+      - "^ftsI_"
+      - "^omp[CF]_"
+  - name: "ceftriaxone"
+    display: "Ceftriaxone"
+    drug_class: "Beta-lactam (3rd-gen Cephalosporin / ESBL)"
+    mechanistic_patterns:
+      - "^blaCTX-M"
+      - "^blaCMY"
+      - "^blaDHA"
+      - "^blaSHV"
+      - "^blaTEM"
+      - "^blaKPC"
+      - "^blaNDM"
+      - "^blaOXA"
+      - "^blaVIM"
+      - "^blaIMP"
+      - "^blaGES"
+      - "^blaPER"
+      - "^blaVEB"
+      - "^blaFOX"
+      - "^blaACT"
+      - "^blaMIR"
+      - "^blaMOX"
+      - "^blaACC"
+      - "^ampC_"
+      - "^ftsI_"
+      - "^omp[CF]_"
+  - name: "ciprofloxacin"
+    display: "Ciprofloxacin"
+    drug_class: "Fluoroquinolone"
+    mechanistic_patterns:
+      - "^gyrA_"
+      - "^gyrB_"
+      - "^parC_"
+      - "^parE_"
+      - "^qnr"
+      - "^qepA"
+      - "^oqx[AB]"
+      - "^aac\\(6'\\)-Ib-cr"
+  - name: "gentamicin"
+    display: "Gentamicin"
+    drug_class: "Aminoglycoside"
+    mechanistic_patterns:
+      - "^aac\\(3\\)"
+      - "^ant\\(2''\\)"
+      - "^rmt"
+      - "^armA"
+      - "^npmA"
+      - "^aac\\(6'\\)-II"
+      - "^aph\\(2''\\)"
+  - name: "trimethoprim-sulfamethoxazole"
+    display: "TMP-SMX"
+    drug_class: "Folate Pathway Inhibitor"
+    mechanistic_patterns:
+      - "^dfr"
+      - "^sul"
+  - name: "tetracycline"
+    display: "Tetracycline"
+    drug_class: "Tetracycline"
+    mechanistic_patterns:
+      - "^tet\\("
+      - "^tet[A-Z]"
+
+stats:
+  min_gene_carriers: 10
+  fdr_alpha: 0.05
+  or_pseudocount: 0.5
+
+modeling:
+  random_seed: 42
+  n_splits: 5
+  min_df: 3
+  logreg_c: 1.0
+  linearsvc_c: 0.5
+  rf_n_estimators: 200
+  rf_min_samples_leaf: 2
+  # FDA / CLSI clinical AST error guidance benchmarks (for contextual reference)
+  fda_vme_limit_pct: 1.5
+  fda_me_limit_pct: 3.0

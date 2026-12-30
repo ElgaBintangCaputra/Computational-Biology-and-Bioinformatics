@@ -1,0 +1,21 @@
+profile,profile_multiline,epi_type,n_isolates,n_resistant,pct_resistant
+No known FQ determinant,"No known
+FQ determinant",clinical,2054,19,0.93
+No known FQ determinant,"No known
+FQ determinant",environmental/other,4063,22,0.54
+Plasmid PMQR (qnr/qepA only),"Plasmid PMQR
+(qnr/qepA only)",clinical,113,26,23.01
+Plasmid PMQR (qnr/qepA only),"Plasmid PMQR
+(qnr/qepA only)",environmental/other,193,175,90.67
+Single gyrA mutation only,"Single gyrA
+mutation only",clinical,165,8,4.85
+Single gyrA mutation only,"Single gyrA
+mutation only",environmental/other,83,60,72.29
+Single gyrA + Plasmid PMQR,"Single gyrA
++ Plasmid PMQR",clinical,10,8,80.0
+Single gyrA + Plasmid PMQR,"Single gyrA
++ Plasmid PMQR",environmental/other,9,8,88.89
+Multi-QRDR (gyrA + parC/2x gyrA),"Multi-QRDR
+(gyrA + parC/2x gyrA)",clinical,1330,1203,90.45
+Multi-QRDR (gyrA + parC/2x gyrA),"Multi-QRDR
+(gyrA + parC/2x gyrA)",environmental/other,99,90,90.91

@@ -1,0 +1,7 @@
+stage,count,pct_of_prev,notes
+1. NCBI PDG000000004.6556 total rows scanned,603150,100.0,Escherichia coli + Shigella release
+2. Filtered to Escherichia coli (taxid=562),530538,87.96,Excludes Shigella spp.
+3. Non-empty AST_phenotypes field,10992,2.07,222 missing asm_acc in raw subset
+4. Actionable binary R/S AST (>=1 drug),8627,78.48,Removed 2365 (21.5%) ND/I-only isolates
+"5. Passing assembly QC (4.2-6.5 Mb, <=1000 contigs)",8627,100.0,"Median len=5.10 Mb, N50=132.1 kb; 216 missing asm_acc"
+6. Assigned to NCBI phylogenetic SNP cluster (PDS_acc),3712,43.03,1882 unique SNP clusters; remaining are singletons

@@ -1,0 +1,7 @@
+drug,display,n_genes_tested,n_sig_enriched_total,n_sig_on_target,n_sig_bystander,pct_sig_bystander,top_bystander_genes
+ampicillin,Ampicillin,184,121,35,86,71.1,"aac(3)-IIe, aac(6')-Ib-cr5, nfsA_G126R"
+ceftriaxone,Ceftriaxone,167,94,20,74,78.7,"rmtE1, gar, parE_E460D"
+ciprofloxacin,Ciprofloxacin,184,95,17,78,82.1,"blaNDM-5, ftsI_I336IKYRI, ompF_Y253EfsTer3"
+gentamicin,Gentamicin,184,91,9,82,90.1,"gar, nfsA_D210LfsTer46, aph(4)-Ia"
+trimethoprim-sulfamethoxazole,TMP-SMX,165,99,12,87,87.9,"rmtE1, aadA5, aac(6')-Ib3"
+tetracycline,Tetracycline,170,86,5,81,94.2,"aadA6, rmtE1, gar"

@@ -1,0 +1,286 @@
+{
+  "release_id": "PDG000000004.6556",
+  "fetched_utc": "2026-12-30T12:23:05.150005+00:00",
+  "amr_metadata_url": "https://ftp.ncbi.nlm.nih.gov/pathogen/Results/Escherichia_coli_Shigella/latest_snps/AMR/PDG000000004.6556.amr.metadata.tsv",
+  "cluster_list_url": "https://ftp.ncbi.nlm.nih.gov/pathogen/Results/Escherichia_coli_Shigella/latest_snps/Clusters/PDG000000004.6556.reference_target.cluster_list.tsv",
+  "output_file": "ecoli_ast_PDG000000004.6556.tsv.gz",
+  "output_sha256": "f73471a3f5af48a96900e44b5a07c6d8943e30dc7e5d9c20397bfdb1c9763b4b",
+  "output_size_bytes": 571832,
+  "total_rows_scanned": 603150,
+  "total_ecoli_rows": 530538,
+  "ecoli_ast_rows": 10992,
+  "clustered_ast_rows": 4267,
+  "unique_bioprojects": 127,
+  "unique_countries": 36,
+  "top_bioprojects": [
+    [
+      "PRJNA292663",
+      2678
+    ],
+    [
+      "PRJNA809394",
+      2076
+    ],
+    [
+      "PRJNA966974",
+      1128
+    ],
+    [
+      "PRJNA1297298",
+      718
+    ],
+    [
+      "PRJNA278886",
+      514
+    ],
+    [
+      "PRJNA324573",
+      379
+    ],
+    [
+      "PRJNA885502",
+      338
+    ],
+    [
+      "PRJNA1271593",
+      330
+    ],
+    [
+      "PRJNA318591",
+      328
+    ],
+    [
+      "PRJNA318589",
+      292
+    ]
+  ],
+  "top_countries": [
+    [
+      "USA",
+      7588
+    ],
+    [
+      "Canada",
+      1334
+    ],
+    [
+      "United Kingdom",
+      718
+    ],
+    [
+      "Netherlands",
+      508
+    ],
+    [
+      "Mexico",
+      154
+    ],
+    [
+      "Germany",
+      91
+    ],
+    [
+      "Australia",
+      89
+    ],
+    [
+      "Brazil",
+      63
+    ],
+    [
+      "Thailand",
+      60
+    ],
+    [
+      "Pakistan",
+      57
+    ]
+  ],
+  "epi_type_counts": {
+    "NULL": 14,
+    "clinical": 4825,
+    "environmental/other": 6153
+  },
+  "top_20_drugs": [
+    {
+      "drug": "gentamicin",
+      "total": 9989,
+      "R": 1304,
+      "S": 6486,
+      "I": 112,
+      "other": 2087,
+      "r_pct_binary": 16.74
+    },
+    {
+      "drug": "ampicillin",
+      "total": 9800,
+      "R": 4007,
+      "S": 4188,
+      "I": 18,
+      "other": 1587,
+      "r_pct_binary": 48.9
+    },
+    {
+      "drug": "amoxicillin-clavulanic acid",
+      "total": 9157,
+      "R": 961,
+      "S": 5685,
+      "I": 492,
+      "other": 2019,
+      "r_pct_binary": 14.46
+    },
+    {
+      "drug": "trimethoprim-sulfamethoxazole",
+      "total": 9130,
+      "R": 1569,
+      "S": 5997,
+      "I": 1,
+      "other": 1563,
+      "r_pct_binary": 20.74
+    },
+    {
+      "drug": "ciprofloxacin",
+      "total": 9060,
+      "R": 1619,
+      "S": 6500,
+      "I": 163,
+      "other": 778,
+      "r_pct_binary": 19.94
+    },
+    {
+      "drug": "tetracycline",
+      "total": 8925,
+      "R": 3251,
+      "S": 4178,
+      "I": 47,
+      "other": 1449,
+      "r_pct_binary": 43.76
+    },
+    {
+      "drug": "meropenem",
+      "total": 7333,
+      "R": 107,
+      "S": 6485,
+      "I": 16,
+      "other": 725,
+      "r_pct_binary": 1.62
+    },
+    {
+      "drug": "ceftriaxone",
+      "total": 7265,
+      "R": 1660,
+      "S": 5569,
+      "I": 11,
+      "other": 25,
+      "r_pct_binary": 22.96
+    },
+    {
+      "drug": "chloramphenicol",
+      "total": 6975,
+      "R": 494,
+      "S": 4180,
+      "I": 74,
+      "other": 2227,
+      "r_pct_binary": 10.57
+    },
+    {
+      "drug": "amikacin",
+      "total": 5990,
+      "R": 77,
+      "S": 3643,
+      "I": 18,
+      "other": 2252,
+      "r_pct_binary": 2.07
+    },
+    {
+      "drug": "ceftazidime",
+      "total": 5929,
+      "R": 1082,
+      "S": 2635,
+      "I": 113,
+      "other": 2099,
+      "r_pct_binary": 29.11
+    },
+    {
+      "drug": "cefoxitin",
+      "total": 5661,
+      "R": 1052,
+      "S": 4358,
+      "I": 137,
+      "other": 114,
+      "r_pct_binary": 19.45
+    },
+    {
+      "drug": "imipenem",
+      "total": 4971,
+      "R": 71,
+      "S": 3328,
+      "I": 34,
+      "other": 1538,
+      "r_pct_binary": 2.09
+    },
+    {
+      "drug": "nalidixic acid",
+      "total": 4795,
+      "R": 386,
+      "S": 4405,
+      "I": 4,
+      "other": 0,
+      "r_pct_binary": 8.06
+    },
+    {
+      "drug": "cefepime",
+      "total": 4685,
+      "R": 799,
+      "S": 3014,
+      "I": 91,
+      "other": 781,
+      "r_pct_binary": 20.95
+    },
+    {
+      "drug": "azithromycin",
+      "total": 4644,
+      "R": 55,
+      "S": 4575,
+      "I": 1,
+      "other": 13,
+      "r_pct_binary": 1.19
+    },
+    {
+      "drug": "piperacillin-tazobactam",
+      "total": 4482,
+      "R": 184,
+      "S": 2867,
+      "I": 76,
+      "other": 1355,
+      "r_pct_binary": 6.03
+    },
+    {
+      "drug": "cefazolin",
+      "total": 4455,
+      "R": 1063,
+      "S": 1719,
+      "I": 181,
+      "other": 1492,
+      "r_pct_binary": 38.21
+    },
+    {
+      "drug": "streptomycin",
+      "total": 4165,
+      "R": 1498,
+      "S": 2657,
+      "I": 0,
+      "other": 10,
+      "r_pct_binary": 36.05
+    },
+    {
+      "drug": "sulfisoxazole",
+      "total": 4145,
+      "R": 1470,
+      "S": 2627,
+      "I": 4,
+      "other": 44,
+      "r_pct_binary": 35.88
+    }
+  ]
+}
